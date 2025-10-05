@@ -1,0 +1,234 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+
+@custom-variant dark (&:is(.dark *));
+
+
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+}
+
+:root {
+  --radius: 0.625rem;
+  --background: #070607; /* deep black */
+  --foreground: #efe9f3; /* soft off-white */
+  --card: oklch(1 0 0);
+  --card-foreground: #efe9f3;
+  --popover: #0b0a0b;
+  --popover-foreground: #efe9f3;
+  --primary: #b39db6; /* muted purple */
+  --primary-foreground: #070607;
+  --secondary: #9b8fa6;
+  --secondary-foreground: #efe9f3;
+  --muted: #1a1520;
+  --muted-foreground: #cfc0d6;
+  --accent: #a997b9;
+  --accent-foreground: #efe9f3;
+  --destructive: #7a3b2a;
+  --border: rgba(150,135,155,0.12);
+  --input: rgba(150,135,155,0.06);
+  --ring: rgba(150,135,155,0.14);
+  --chart-1: #8f7b92;
+  --chart-2: #9b8fa6;
+  --chart-3: #b39db6;
+  --chart-4: #a0889d;
+  --chart-5: #9b8fa6;
+  --sidebar: #070607;
+  --sidebar-foreground: #efe9f3;
+  --sidebar-primary: #6f5f73;
+  --sidebar-primary-foreground: #efe9f3;
+  --sidebar-accent: #a997b9;
+  --sidebar-accent-foreground: #efe9f3;
+  --sidebar-border: rgba(91,78,96,0.6);
+  --sidebar-ring: rgba(107,89,115,0.6);
+  /* Planet-themed muted colors (Mars -> Venus) */
+  --planet-mars: #8b4a3a;
+  --planet-mars-tint: rgba(139,74,58,0.07);
+  --planet-mars-border: rgba(139,74,58,0.2);
+  --planet-jupiter: #c4a77b;
+  --planet-jupiter-tint: rgba(196,167,123,0.07);
+  --planet-jupiter-border: rgba(196,167,123,0.2);
+  --planet-saturn: #bfa07a;
+  --planet-saturn-tint: rgba(191,160,122,0.07);
+  --planet-saturn-border: rgba(191,160,122,0.2);
+  --planet-uranus: #6fb3b7;
+  --planet-uranus-tint: rgba(111,179,183,0.07);
+  --planet-uranus-border: rgba(111,179,183,0.2);
+  --planet-neptune: #5a6fb5;
+  --planet-neptune-tint: rgba(90,111,181,0.07);
+  --planet-neptune-border: rgba(90,111,181,0.2);
+  --planet-earth: #4f7f5a;
+  --planet-earth-tint: rgba(79,127,90,0.07);
+  --planet-earth-border: rgba(79,127,90,0.2);
+  --planet-venus: #b48a66;
+  --planet-venus-tint: rgba(180,138,102,0.07);
+  --planet-venus-border: rgba(180,138,102,0.2);
+}
+
+.dark {
+  --background: #070607;
+  --foreground: #efe9f3;
+  --card: #0b0a0b;
+  --card-foreground: #efe9f3;
+  --popover: #0b0a0b;
+  --popover-foreground: #efe9f3;
+  --primary: #b39db6;
+  --primary-foreground: #070607;
+  --secondary: #9b8fa6;
+  --secondary-foreground: #efe9f3;
+  --muted: #1a1520;
+  --muted-foreground: #cfc0d6;
+  --accent: #a997b9;
+  --accent-foreground: #efe9f3;
+  --destructive: #7a3b2a;
+  --border: rgba(150,135,155,0.06);
+  --input: rgba(150,135,155,0.04);
+  --ring: rgba(150,135,155,0.12);
+  --chart-1: #8f7b92;
+  --chart-2: #9b8fa6;
+  --chart-3: #b39db6;
+  --chart-4: #a0889d;
+  --chart-5: #9b8fa6;
+  --sidebar: #070607;
+  --sidebar-foreground: #efe9f3;
+  --sidebar-primary: #6f5f73;
+  --sidebar-primary-foreground: #efe9f3;
+  --sidebar-accent: #a997b9;
+  --sidebar-accent-foreground: #efe9f3;
+  --sidebar-border: rgba(91,78,96,0.6);
+  --sidebar-ring: rgba(107,89,115,0.6);
+  /* Planet-themed muted colors (Mars -> Venus) */
+  --planet-mars: #8b4a3a;
+  --planet-jupiter: #c4a77b;
+  --planet-saturn: #bfa07a;
+  --planet-uranus: #6fb3b7;
+  --planet-neptune: #5a6fb5;
+  --planet-earth: #4f7f5a;
+  --planet-venus: #b48a66;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Mona Sans', 'Inter', 'sans-serif';
+  }
+  h1, h2, h3, h4, h5, h6, .heading, .title {
+    font-family: 'Metrophobic', 'Mona Sans', 'Inter', 'sans-serif';
+  }
+}
+
+/* ReadMore page theme helpers (moved from runtime-injected style in page.tsx) */
+.rm-theme {
+  --theme-start: #3b82f6; /* blue */
+  --theme-end: #8b5cf6; /* purple */
+  --theme-gradient: linear-gradient(90deg,var(--theme-start),var(--theme-end));
+  --bg: #ffffff;
+  --muted-sub: #6b7280; /* gray-600 */
+  --muted-text: #374151; /* gray-700 */
+  --muted-dim: #6b7280;
+  --card-border: rgba(16,24,40,0.06);
+  --card-shadow: rgba(16,24,40,0.04);
+}
+.rm-theme .theme-heading { background: var(--theme-gradient); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.rm-theme .theme-accent { background-image: var(--theme-gradient); color: #fff; }
+/* button helpers */
+.rm-theme .btn-accent {
+  background: linear-gradient(90deg,var(--theme-start),var(--theme-end));
+  color: #fff;
+  border-radius: 9999px; /* pill */
+  padding: 0.6rem 1rem;
+  border: none;
+  display: inline-flex; align-items: center; gap: 0.6rem;
+}
+.rm-theme .btn-accent:hover {
+  filter: brightness(1.03);
+}
+.rm-theme .icon-btn { background: transparent; border-radius: 8px; padding: 0.45rem; transition: background 180ms ease, color 180ms ease, transform 140ms ease; }
+.rm-theme .icon-btn:hover { background: rgba(59,130,246,0.08); color: var(--theme-start); transform: translateY(-1px); }
+/* search/select focus */
+.rm-theme input:focus, .rm-theme select:focus { outline: none; box-shadow: 0 0 0 4px rgba(59,130,246,0.08); border-color: var(--theme-start); }
+.rm-theme input::placeholder { color: #9ca3af; }
+/* white themed input/select with gradient border using layered backgrounds */
+.rm-theme .themed-field {
+  /* create a rounded gradient border using background layering so corners remain rounded */
+  background: linear-gradient(#fff,#fff) padding-box, linear-gradient(90deg,var(--theme-start),var(--theme-end)) border-box;
+  color: var(--muted-text);
+  border-radius: 9999px; /* pill */
+  padding: 0.55rem 0.9rem;
+  border: 1px solid transparent; /* used with border-box background */
+  min-height: 44px;
+  -webkit-appearance: none; appearance: none;
+  box-sizing: border-box;
+}
+@media (max-width: 640px) {
+  .rm-theme .themed-field { padding: 0.5rem 0.75rem; min-height: 40px; }
+}
+/* pills by planet color: we'll set inline styles for accuracy */
+.rm-theme .theme-accent-border { border-image: linear-gradient(90deg,var(--theme-start),var(--theme-end)) 1; }
+/* pill helper: pinch on active, lift on selected */
+.rm-theme .pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  transition: transform 220ms cubic-bezier(.2,.9,.25,1), background 220ms ease, color 220ms ease, box-shadow 220ms ease, border-color 220ms ease;
+  transform: translateY(0) scale(1);
+  will-change: transform, box-shadow, background;
+  box-sizing: border-box;
+  /* vertical padding slightly increased for better vertical centering */
+  padding: 0.55rem 1rem; /* top/bottom 0.55rem, left/right 1rem */
+  border-radius: 9999px; /* fully rounded */
+  font-size: 0.95rem;
+  line-height: 1;
+  min-height: 40px;
+  position: relative;
+}
+.rm-theme .pill:active { transform: scale(0.985); }
+@keyframes rm-sparkle {
+  0% { opacity: 0; transform: translateY(-6px) rotate(-8deg) scale(0.6); }
+  50% { opacity: 1; transform: translateY(-2px) rotate(4deg) scale(1); }
+  100% { opacity: 0; transform: translateY(-8px) rotate(12deg) scale(0.8); }
+}
+.rm-theme .pill.selected { transform: translateY(-3px) scale(1.01); box-shadow: 0 10px 30px rgba(16,24,40,0.12); color: #fff; border: 1px solid transparent; }
+.rm-theme .pill.selected.all-sparkle::after { content: '\2728'; }
+.rm-theme .pill.selected.all-sparkle::after { content: '\u2728'; position: absolute; right: -6px; top: -6px; font-size: 14px; color: rgba(255,255,255,0.95); animation: rm-sparkle 1200ms ease-in-out infinite; pointer-events: none; }

@@ -1,0 +1,1082 @@
+{
+  "answer": "The consensus among experts is that microgravity has a detrimental effect on bone density, leading to skeletal degradation, bone loss, and osteoporosis, particularly in long-duration spaceflight missions. This is attributed to the lack of gravitational loading, which is essential for maintaining bone health. The risks associated with bone loss in microgravity environments include increased susceptibility to fractures and deteriorated bone quality.\n\nAt the molecular level, several key genes are involved in the regulation of stemness, proliferation, and differentiation under microgravity conditions. These genes include SOX2, NANOG, MYC, KLF, and OCT4, which play crucial roles in maintaining stem cell pluripotency and self-renewal. The involvement of these genes in the regulation of stemness, proliferation, and differentiation under microgravity conditions suggests that microgravity may disrupt the normal balance between bone resorption and bone formation, leading to a decrease in bone density and an increased risk of osteoporosis and other bone-related disorders.\n\nThe key biological mechanisms relevant to the question include disruption of mechanotransduction pathways, alterations in stem cell biology, changes in cell differentiation and proliferation, and inflammation and oxidative stress. Microgravity disrupts the normal mechanical loading and stress on bones, which alters the signaling pathways that regulate bone cell activity and bone remodeling. This, in turn, affects the expression and activity of genes involved in stem cell pluripotency and self-renewal, leading to changes in the balance between bone resorption and bone formation.\n\nStatistical evidence supports the conclusion that microgravity induces bone loss through multiple mechanisms, including osteoclastic activity, osteocytic osteolysis, and osteoblastic cell cycle inhibition. Ionizing radiation exacerbates bone loss by reducing vertebral strength and increasing collagen fragmentation. Specific genes, such as CDKN1a/p21, MMP1, MMP3, and MMP10, are involved in cell cycle regulation, matrix degradation, and bone resorption, and their expression is altered in microgravity environments.\n\nHowever, there are still research gaps in our understanding of the effects of microgravity on bone density and gene expression. For example, there is a lack of studies on humans under microgravity conditions, and further research is needed to fully understand the underlying mechanisms and to confirm the findings with unknown p-values. Nevertheless, the current evidence provides valuable insights into the effects of microgravity on bone density and gene expression, and highlights the need for further research to develop effective countermeasures to mitigate these effects and ensure the health and safety of astronauts on long-duration space missions.",
+  "key_findings": [
+    "Microgravity leads to a significant decrease in bone density due to the lack of mechanical loading and stress on bones.",
+    "The genes SOX2, NANOG, MYC, KLF, and OCT4 are involved in the regulation of stemness, proliferation, and differentiation under microgravity conditions.",
+    "Microgravity disrupts the normal balance between bone resorption and bone formation by altering the expression and activity of key genes.",
+    "Ionizing radiation exacerbates bone loss by reducing vertebral strength and increasing collagen fragmentation.",
+    "Prolonged exposure to microgravity increases the risk of osteoporosis, fractures, and other bone-related disorders due to deteriorated bone quality."
+  ],
+  "evidence_summary": [
+    {
+      "claim": "crew health and safety challenges",
+      "source": "PMC5460236",
+      "confidence": 0.9,
+      "supporting_data": {
+        "relevance": "human missions beyond low-Earth orbit"
+      },
+      "evidence_type": "experimental"
+    },
+    {
+      "claim": "disadaptation to Earth's gravity",
+      "source": "PMC4136787",
+      "confidence": 0.9,
+      "supporting_data": {
+        "relevance": "long-term space missions"
+      },
+      "evidence_type": "experimental"
+    },
+    {
+      "claim": "unknown",
+      "source": "PMC7998608",
+      "confidence": 0.9,
+      "supporting_data": {
+        "relevance": "Mars and deep space missions"
+      },
+      "evidence_type": "experimental"
+    },
+    {
+      "claim": "cardiovascular dysfunction",
+      "source": "PMC8396460",
+      "confidence": 0.9,
+      "supporting_data": {
+        "relevance": "lunar and interplanetary space missions"
+      },
+      "evidence_type": "experimental"
+    },
+    {
+      "claim": "oxidative stress",
+      "source": "PMC8396460",
+      "confidence": 0.9,
+      "supporting_data": {
+        "relevance": "deep space missions"
+      },
+      "evidence_type": "experimental"
+    },
+    {
+      "claim": "oxidative stress",
+      "source": "PMC5666799",
+      "confidence": 0.9,
+      "supporting_data": {
+        "relevance": "deep space missions"
+      },
+      "evidence_type": "experimental"
+    },
+    {
+      "claim": "skeletal degradation",
+      "source": "PMC5666799",
+      "confidence": 0.9,
+      "supporting_data": {
+        "relevance": "deep space missions"
+      },
+      "evidence_type": "experimental"
+    },
+    {
+      "claim": "bone loss",
+      "source": "PMC3630201",
+      "confidence": 0.9,
+      "supporting_data": {
+        "relevance": "long-duration spaceflight missions"
+      },
+      "evidence_type": "experimental"
+    },
+    {
+      "claim": "osteoporosis",
+      "source": "PMC3630201",
+      "confidence": 0.9,
+      "supporting_data": {
+        "relevance": "long-duration spaceflight missions"
+      },
+      "evidence_type": "experimental"
+    },
+    {
+      "claim": "increased susceptibility to infections",
+      "source": "PMC11988870",
+      "confidence": 0.9,
+      "supporting_data": {
+        "relevance": "prolonged space travel"
+      },
+      "evidence_type": "experimental"
+    },
+    {
+      "claim": "lipid dysregulation",
+      "source": "PMC11988870",
+      "confidence": 0.9,
+      "supporting_data": {
+        "relevance": "prolonged space travel"
+      },
+      "evidence_type": "experimental"
+    },
+    {
+      "claim": "vascular remodeling",
+      "source": "PMC11988870",
+      "confidence": 0.9,
+      "supporting_data": {
+        "relevance": "prolonged space travel"
+      },
+      "evidence_type": "experimental"
+    },
+    {
+      "claim": "accelerated bone loss",
+      "source": "PMC11988870",
+      "confidence": 0.9,
+      "supporting_data": {
+        "relevance": "prolonged space travel"
+      },
+      "evidence_type": "experimental"
+    },
+    {
+      "claim": "increased risk of fracture",
+      "source": "PMC6813909",
+      "confidence": 0.9,
+      "supporting_data": {
+        "relevance": "unknown"
+      },
+      "evidence_type": "experimental"
+    },
+    {
+      "claim": "increased fracture risk due to deteriorated bone quality",
+      "source": "PMC6222041",
+      "confidence": 0.9,
+      "supporting_data": {
+        "relevance": "unknown"
+      },
+      "evidence_type": "experimental"
+    },
+    {
+      "claim": "unknown",
+      "source": "PMC5587110",
+      "confidence": 0.9,
+      "supporting_data": {
+        "relevance": "Mars and deep space missions"
+      },
+      "evidence_type": "experimental"
+    },
+    {
+      "claim": "SOX2 involved in space adaptation",
+      "source": "PMC7998608",
+      "confidence": 0.85,
+      "supporting_data": {
+        "mentions": 1
+      },
+      "evidence_type": "experimental"
+    },
+    {
+      "claim": "NANOG involved in space adaptation",
+      "source": "PMC7998608",
+      "confidence": 0.85,
+      "supporting_data": {
+        "mentions": 1
+      },
+      "evidence_type": "experimental"
+    },
+    {
+      "claim": "MYC involved in space adaptation",
+      "source": "PMC7998608",
+      "confidence": 0.85,
+      "supporting_data": {
+        "mentions": 1
+      },
+      "evidence_type": "experimental"
+    },
+    {
+      "claim": "KLF involved in space adaptation",
+      "source": "PMC7998608",
+      "confidence": 0.85,
+      "supporting_data": {
+        "mentions": 1
+      },
+      "evidence_type": "experimental"
+    },
+    {
+      "claim": "OCT4 involved in space adaptation",
+      "source": "PMC7998608",
+      "confidence": 0.85,
+      "supporting_data": {
+        "mentions": 1
+      },
+      "evidence_type": "experimental"
+    },
+    {
+      "claim": "SOX2 involved in space adaptation",
+      "source": "PMC7998608",
+      "confidence": 0.85,
+      "supporting_data": {
+        "mentions": 1
+      },
+      "evidence_type": "experimental"
+    },
+    {
+      "claim": "NANOG involved in space adaptation",
+      "source": "PMC7998608",
+      "confidence": 0.85,
+      "supporting_data": {
+        "mentions": 1
+      },
+      "evidence_type": "experimental"
+    },
+    {
+      "claim": "MYC involved in space adaptation",
+      "source": "PMC7998608",
+      "confidence": 0.85,
+      "supporting_data": {
+        "mentions": 1
+      },
+      "evidence_type": "experimental"
+    },
+    {
+      "claim": "KLF involved in space adaptation",
+      "source": "PMC7998608",
+      "confidence": 0.85,
+      "supporting_data": {
+        "mentions": 1
+      },
+      "evidence_type": "experimental"
+    },
+    {
+      "claim": "OCT4 involved in space adaptation",
+      "source": "PMC7998608",
+      "confidence": 0.85,
+      "supporting_data": {
+        "mentions": 1
+      },
+      "evidence_type": "experimental"
+    },
+    {
+      "claim": "SOX2 involved in space adaptation",
+      "source": "PMC7998608",
+      "confidence": 0.85,
+      "supporting_data": {
+        "mentions": 1
+      },
+      "evidence_type": "experimental"
+    },
+    {
+      "claim": "NANOG involved in space adaptation",
+      "source": "PMC7998608",
+      "confidence": 0.85,
+      "supporting_data": {
+        "mentions": 1
+      },
+      "evidence_type": "experimental"
+    },
+    {
+      "claim": "MYC involved in space adaptation",
+      "source": "PMC7998608",
+      "confidence": 0.85,
+      "supporting_data": {
+        "mentions": 1
+      },
+      "evidence_type": "experimental"
+    },
+    {
+      "claim": "KLF involved in space adaptation",
+      "source": "PMC7998608",
+      "confidence": 0.85,
+      "supporting_data": {
+        "mentions": 1
+      },
+      "evidence_type": "experimental"
+    },
+    {
+      "claim": "OCT4 involved in space adaptation",
+      "source": "PMC7998608",
+      "confidence": 0.85,
+      "supporting_data": {
+        "mentions": 1
+      },
+      "evidence_type": "experimental"
+    },
+    {
+      "claim": "microgravity induces pelvic bone loss through osteoclastic activity, osteocytic osteolysis, and osteoblastic cell cycle inhibition",
+      "source": "PMC3630201",
+      "confidence": 0.95,
+      "supporting_data": {
+        "p_value": "0.004 (TRAP-positive osteoclast-covered trabecular bone surfaces), 0.022 (lacunar osteolysis), 0.008 (lacunar osteolysis), 0.037 (lacunar osteolysis)",
+        "sample_size": null
+      },
+      "evidence_type": "experimental"
+    },
+    {
+      "claim": "ionizing radiation reduces vertebral strength and increases collagen fragmentation",
+      "source": "PMC6813909",
+      "confidence": 0.95,
+      "supporting_data": {
+        "p_value": "< 0.001",
+        "sample_size": null
+      },
+      "evidence_type": "experimental"
+    },
+    {
+      "claim": "non-enzymatic collagen crosslinking increases with radiation dose",
+      "source": "PMC6813909",
+      "confidence": 0.95,
+      "supporting_data": {
+        "p_value": "< 0.001",
+        "sample_size": null
+      },
+      "evidence_type": "experimental"
+    },
+    {
+      "claim": "reduced variation in fatigue life using the new method",
+      "source": "PMC6222041",
+      "confidence": 0.95,
+      "supporting_data": {
+        "p_value": "< 0.01",
+        "sample_size": null
+      },
+      "evidence_type": "experimental"
+    },
+    {
+      "claim": "increased expression of CDKN1a/p21 in bone",
+      "source": "PMC3630201",
+      "confidence": 0.95,
+      "supporting_data": {
+        "p_value": "<0.01",
+        "sample_size": null
+      },
+      "evidence_type": "experimental"
+    },
+    {
+      "claim": "increased expression of MMP1, MMP3, and MMP10 in bone",
+      "source": "PMC3630201",
+      "confidence": 0.95,
+      "supporting_data": {
+        "p_value": "<0.01",
+        "sample_size": null
+      },
+      "evidence_type": "experimental"
+    },
+    {
+      "claim": "decreased expression of Trp53 in bone",
+      "source": "PMC3630201",
+      "confidence": 0.95,
+      "supporting_data": {
+        "p_value": "<0.01",
+        "sample_size": null
+      },
+      "evidence_type": "experimental"
+    },
+    {
+      "claim": "spaceflight downregulated Ptgs2 expression",
+      "source": "PMC8396460",
+      "confidence": 0.95,
+      "supporting_data": {
+        "p_value": "unknown",
+        "sample_size": null
+      },
+      "evidence_type": "experimental"
+    },
+    {
+      "claim": "spaceflight upregulated Nox1 expression",
+      "source": "PMC8396460",
+      "confidence": 0.95,
+      "supporting_data": {
+        "p_value": "unknown",
+        "sample_size": null
+      },
+      "evidence_type": "experimental"
+    },
+    {
+      "claim": "microgravity culture with stirred microspheres increased the proportion of SSEA-3-positive hASCs",
+      "source": "PMC7998608",
+      "confidence": 0.95,
+      "supporting_data": {
+        "p_value": "unknown",
+        "sample_size": null
+      },
+      "evidence_type": "experimental"
+    },
+    {
+      "claim": "high-LET 56Fe radiation increases redox-related gene expression",
+      "source": "PMC5666799",
+      "confidence": 0.95,
+      "supporting_data": {
+        "p_value": "unknown",
+        "sample_size": null
+      },
+      "evidence_type": "experimental"
+    },
+    {
+      "claim": "high-LET 56Fe radiation impairs osteoblastogenesis",
+      "source": "PMC5666799",
+      "confidence": 0.95,
+      "supporting_data": {
+        "p_value": "unknown",
+        "sample_size": null
+      },
+      "evidence_type": "experimental"
+    },
+    {
+      "claim": "spaceflight downregulated Tnf expression",
+      "source": "PMC8396460",
+      "confidence": 0.95,
+      "supporting_data": {
+        "p_value": "unknown",
+        "sample_size": null
+      },
+      "evidence_type": "experimental"
+    },
+    {
+      "claim": "spaceflight downregulated Nfe2l2 (Nrf2) expression",
+      "source": "PMC8396460",
+      "confidence": 0.95,
+      "supporting_data": {
+        "p_value": "unknown",
+        "sample_size": null
+      },
+      "evidence_type": "experimental"
+    },
+    {
+      "claim": "spaceflight upregulated Myc expression",
+      "source": "PMC8396460",
+      "confidence": 0.95,
+      "supporting_data": {
+        "p_value": "unknown",
+        "sample_size": null
+      },
+      "evidence_type": "experimental"
+    }
+  ],
+  "contradictions": [],
+  "confidence_score": 0.8416666666666667,
+  "knowledge_gaps": [
+    "Research gap: No studies found on Homo sapiens under microgravity.",
+    "Research gap: No studies found on Homo sapiens under radiation.",
+    "Research gap: No studies found on Mus musculus under microgravity."
+  ],
+  "citations": [
+    "PMC11988870",
+    "PMC3630201",
+    "PMC4136787",
+    "PMC5460236",
+    "PMC5587110",
+    "PMC5666799",
+    "PMC6222041",
+    "PMC6813909",
+    "PMC7998608",
+    "PMC8396460"
+  ],
+  "relevant_tables": [
+    {
+      "source": "PMC11988870",
+      "item_id": "PMC11988870_table_1",
+      "item_type": "Table",
+      "details": [
+        "Microgravity causes imbalance between M1 and M2 polarization in macrophages",
+        "Microgravity decreases antigen presentation in dendritic cells",
+        "Microgravity increases neutrophil numbers but decreases their functionality"
+      ],
+      "filename": "bs_table_1.csv",
+      "relevance_score": 3
+    },
+    {
+      "source": "PMC5460236",
+      "item_id": "PMC5460236_table_2",
+      "item_type": "Table",
+      "details": [
+        "Bisphosphonates should be tested for efficacy in astronauts on the ISS during a 6-month mission.",
+        "The preservation and reversibility of bone structure and strength should be evaluated when assessing countermeasures.",
+        "Bone loss studies of genetically altered mice exposed to weightlessness are recommended."
+      ],
+      "filename": "bs_table_1.csv",
+      "relevance_score": 2
+    },
+    {
+      "source": "PMC3630201",
+      "item_id": "PMC3630201_table_3",
+      "item_type": "Table",
+      "details": [
+        "Bone volume fraction decreased by 6.29% in spaceflight compared to ground control (p = 0.005)",
+        "No significant difference in total volume between spaceflight and ground control (p = 0.515)",
+        "No significant difference in bone volume between spaceflight and ground control (p = 0.095)"
+      ],
+      "filename": "bs_table_1.csv",
+      "relevance_score": 2
+    },
+    {
+      "source": "PMC5666799",
+      "item_id": "PMC5666799_table_2",
+      "item_type": "Table",
+      "details": [
+        "The table provides information about three genes: Runx2, Bglap, and Alpl.",
+        "These genes are involved in the differentiation process.",
+        "The official names of these genes are Runt Related Transcription Factor 2, Bone γ carboxyglutamate protein (osteocalcin), and Alkaline Phosphatase Ligand, respectively."
+      ],
+      "filename": "bs_table_3.csv",
+      "relevance_score": 1
+    },
+    {
+      "source": "PMC5666799",
+      "item_id": "PMC5666799_table_3",
+      "item_type": "Table",
+      "details": [
+        "The percentage of Grey/Not Grey coat changes significantly with radiation dose, reaching 100% at 200 cGy.",
+        "The percent bone volume decreases with increasing radiation dose.",
+        "The trabecular thickness decreases slightly with increasing radiation dose."
+      ],
+      "filename": "bs_table_1.csv",
+      "relevance_score": 1
+    },
+    {
+      "source": "PMC6222041",
+      "item_id": "PMC6222041_table_2",
+      "item_type": "Table",
+      "details": [
+        "The minimum tissue area is comparable between K EXP and K FEA conditions (p = 0.92).",
+        "The average tissue area is comparable between K EXP and K FEA conditions (p = 0.47).",
+        "The bone volume to tissue volume ratio (BV/TV) is slightly different between K EXP and K FEA conditions (p = 0.08)."
+      ],
+      "filename": "bs_table_5.csv",
+      "relevance_score": 1
+    },
+    {
+      "source": "PMC5460236",
+      "item_id": "PMC5460236_table_1",
+      "item_type": "Table",
+      "details": [
+        "Quantifying post-landing vertigo and orthostatic intolerance is crucial for crew safety",
+        "Artificial gravity may be needed as a multisystem countermeasure",
+        "Studies on humans are essential to determine the effects of gravity on micronucleation and intrapulmonary shunting"
+      ],
+      "filename": "bs_table_2.csv",
+      "relevance_score": 0
+    },
+    {
+      "source": "PMC4136787",
+      "item_id": "PMC4136787_table_1",
+      "item_type": "Table",
+      "details": [
+        "Temperature ranges from 19.5 to 27.0 °C across different locations.",
+        "Relative humidity ranges from 49 to 71% across different locations.",
+        "Animal facility has the highest temperature at 23.0 °C."
+      ],
+      "filename": "bs_table_4.csv",
+      "relevance_score": 0
+    },
+    {
+      "source": "PMC4136787",
+      "item_id": "PMC4136787_table_2",
+      "item_type": "Table",
+      "details": [
+        "The Flight vivarium control (SFV) group has the most in vivo studies with 20.",
+        "The Flight experiment (SF) group has the fewest in vivo studies with 5.",
+        "The Ground control experiment (GC) group has 16 in vitro studies."
+      ],
+      "filename": "bs_table_6.csv",
+      "relevance_score": 0
+    },
+    {
+      "source": "PMC4136787",
+      "item_id": "PMC4136787_table_3",
+      "item_type": "Table",
+      "details": [
+        "Mice arrived from the breeding facility 38 days before the experiment started.",
+        "RFID-chips and ear marking were performed 37 days before the experiment started.",
+        "Telemetry probes were implanted 36 days before the experiment started."
+      ],
+      "filename": "bs_table_2.csv",
+      "relevance_score": 0
+    },
+    {
+      "source": "PMC4136787",
+      "item_id": "PMC4136787_table_4",
+      "item_type": "Table",
+      "details": [
+        "Voluntary running is significantly higher in flight conditions compared to ground control.",
+        "Blood pressure signal quality is higher in flight conditions compared to ground control.",
+        "The table suggests a positive correlation between flight conditions and physiological activity."
+      ],
+      "filename": "bs_table_3.csv",
+      "relevance_score": 0
+    },
+    {
+      "source": "PMC4136787",
+      "item_id": "PMC4136787_table_5",
+      "item_type": "Table",
+      "details": [
+        "Mice arrived from the breeding facility 51 days before launch.",
+        "RFID-chips implantation and ear marking occurred 50 days before launch.",
+        "Telemetry probes implantation occurred 50 days before launch."
+      ],
+      "filename": "bs_table_1.csv",
+      "relevance_score": 0
+    },
+    {
+      "source": "PMC7998608",
+      "item_id": "PMC7998608_table_1",
+      "item_type": "Table",
+      "details": [
+        "Cell viability is highest in collagen dish condition at 99.9%.",
+        "SSEA-3 positivity is highest in polystyrene beads (static) condition at 2.5%.",
+        "SSEA-3(+) cell growth rate is highest in polystyrene beads (static) condition at 6.1."
+      ],
+      "filename": "bs_table_2.csv",
+      "relevance_score": 0
+    },
+    {
+      "source": "PMC7998608",
+      "item_id": "PMC7998608_table_2",
+      "item_type": "Table",
+      "details": [
+        "Primers for ACTB and OCT4 genes are provided"
+      ],
+      "filename": "bs_table_1.csv",
+      "relevance_score": 0
+    },
+    {
+      "source": "PMC8396460",
+      "item_id": "PMC8396460_table_1",
+      "item_type": "Table",
+      "details": [
+        "Cdkn1a is upregulated with a fold change of 6.80",
+        "Myc is upregulated with a fold change of 3.91",
+        "Hif1a is upregulated with a fold change of 1.58"
+      ],
+      "filename": "bs_table_2.csv",
+      "relevance_score": 0
+    },
+    {
+      "source": "PMC8396460",
+      "item_id": "PMC8396460_table_2",
+      "item_type": "Table",
+      "details": [
+        "Nox1 is upregulated by 6.62-fold",
+        "Tpo is upregulated by 2.35-fold",
+        "Slc41a3 is upregulated by 1.97-fold"
+      ],
+      "filename": "bs_table_1.csv",
+      "relevance_score": 0
+    },
+    {
+      "source": "PMC5666799",
+      "item_id": "PMC5666799_table_1",
+      "item_type": "Table",
+      "details": [
+        "Caspase 3 is present in both proliferative stage and terminal differentiation",
+        "Cdk2 is present in proliferative stage and terminal differentiation",
+        "CuZnSOD and Catalase have distinct presence in proliferative stage and terminal differentiation"
+      ],
+      "filename": "bs_table_2.csv",
+      "relevance_score": 0
+    },
+    {
+      "source": "PMC3630201",
+      "item_id": "PMC3630201_table_1",
+      "item_type": "Table",
+      "details": [
+        "There is no significant difference in length between ground control and flight conditions.",
+        "The width at point b is significantly decreased in the flight condition compared to the ground control condition.",
+        "The width at point c is not significantly different between ground control and flight conditions."
+      ],
+      "filename": "bs_table_2.csv",
+      "relevance_score": 0
+    },
+    {
+      "source": "PMC3630201",
+      "item_id": "PMC3630201_table_2",
+      "item_type": "Table",
+      "details": [
+        "Akt3 has a significant decrease in gene expression (p-value: 0.00432)",
+        "Akt1 has a non-significant decrease in gene expression (p-value: 0.32367)",
+        "Akt2 has a non-significant increase in gene expression (p-value: 0.65125)"
+      ],
+      "filename": "bs_table_3.csv",
+      "relevance_score": 0
+    },
+    {
+      "source": "PMC6222041",
+      "item_id": "PMC6222041_table_1",
+      "item_type": "Table",
+      "details": [
+        "The maximum force of L4 specimens ranges from 37.5 N to 50.2 N.",
+        "The minimum tissue area of L5 specimens ranges from 1.18 mm^2 to 1.75 mm^2.",
+        "The L5 N f values range from 46,516 to 476,045."
+      ],
+      "filename": "bs_table_6.csv",
+      "relevance_score": 0
+    },
+    {
+      "source": "PMC5587110",
+      "item_id": "PMC5587110_table_1",
+      "item_type": "Table",
+      "details": [
+        "The Ct values for dnaK, rpoA, and srlR genes vary across different DNA template concentrations and genomic E. coli DNA assays.",
+        "The highest Ct value observed was 29.87 for the srlR gene in the Low DNA Template, Lyophilized condition.",
+        "The lowest Ct value observed was 15.71 for the dnaK gene in the High DNA Template, Control condition."
+      ],
+      "filename": "bs_table_2.csv",
+      "relevance_score": 0
+    },
+    {
+      "source": "PMC5587110",
+      "item_id": "PMC5587110_table_2",
+      "item_type": "Table",
+      "details": [
+        "The expression level of dnaK in Singleplex is 19.8 +/- 0.53",
+        "The expression level of rpoA in Singleplex is 19.6 +/- 0.40",
+        "The expression levels of dnaK and rpoA in Duplex are 20.4 +/- 0.80 and 20.3 +/- 0.39, respectively"
+      ],
+      "filename": "bs_table_3.csv",
+      "relevance_score": 0
+    },
+    {
+      "source": "PMC5587110",
+      "item_id": "PMC5587110_table_3",
+      "item_type": "Table",
+      "details": [
+        "Probe sequence provided for 16S genomic region in E. coli",
+        "No explicit gene expression or numerical data provided",
+        "Sequence data appears to be related to genomic region identification"
+      ],
+      "filename": "bs_table_1.csv",
+      "relevance_score": 0
+    }
+  ],
+  "relevant_figures": [
+    {
+      "source": "PMC11988870",
+      "item_id": "PMC11988870_figure_3",
+      "item_type": "Figure",
+      "details": "Microgravity-induced changes in cancer. This figure illustrates the diverse effects of microgravity on cancer cells, with a particular focus on cancer stem cells (CSCs) and thyroid cancer. Exposure to microgravity has been shown to increase apoptosis, or programmed cell death, in cancer cells. It also alters CSC properties, leading to a decrease in pluripotency markers and an increase in differentiation. Additionally, microgravity induces structural changes in the cytoskeleton and extracellular ",
+      "filename": null,
+      "relevance_score": 4
+    },
+    {
+      "source": "PMC11988870",
+      "item_id": "PMC11988870_figure_1",
+      "item_type": "Figure",
+      "details": "Effects of microgravity on the human immune system. This figure illustrates the complex impact of microgravity on various immune cell populations and key molecular signaling pathways. Exposure to microgravity leads to significant alterations in immune cell function, including a shift in macrophage polarization from the pro-inflammatory M1 phenotype to the anti-inflammatory M2 phenotype. Dendritic cells exhibit a reduced capacity for antigen presentation, while neutrophil numbers increase, but th",
+      "filename": null,
+      "relevance_score": 3
+    },
+    {
+      "source": "PMC11988870",
+      "item_id": "PMC11988870_figure_2",
+      "item_type": "Figure",
+      "details": "Structural and functional adaptations of tissues and organ systems in microgravity environments. This figure illustrates the broad impact of microgravity on various tissues and organ systems, highlighting key structural and functional adaptations. Microvascular endothelial cells exhibit inhibited proliferation, decreased IL-6 production, and increased nitric oxide (NO) production. In the liver, microgravity alters hepatic metabolism, leading to increased lipotoxicity, elevated angiopoietin level",
+      "filename": null,
+      "relevance_score": 3
+    },
+    {
+      "source": "PMC11988870",
+      "item_id": "PMC11988870_figure_4",
+      "item_type": "Figure",
+      "details": "Microgravity effects on stem cell differentiation and regenerative potential. This figure illustrates key findings related to the effects of microgravity on stem cell behavior. Microgravity has been associated with enhanced cell proliferation, potentially contributing to tissue repair processes. Additionally, it leads to the temporary deactivation of the Hippo pathway, involving upstream regulators such as MST1/2, SAV1, WWC1-3, LATS1/2, and MOB1, which in turn promotes the nuclear translocation ",
+      "filename": null,
+      "relevance_score": 3
+    },
+    {
+      "source": "PMC5587110",
+      "item_id": "PMC5587110_figure_2",
+      "item_type": "Figure",
+      "details": "(A) Photo of SPM. (B) Typical RNA quality from SPM with E . coli (left panel) and mouse liver (right panel), control Qiagen (left lane) SPM (right lane). Center panel shows RNA quality from the 1 g control (left lane) and the returned microgravity sample from ISS (right lane). (C-E) Scatter plots with jitter of the microgravity and 1 g control E . coli singleplex (C), duplex (D) and triplex (E) reactions. One outlier is indicated by the open marker in C. One of the microgravity triplex tubes did",
+      "filename": null,
+      "relevance_score": 3
+    },
+    {
+      "source": "PMC5666799",
+      "item_id": "PMC5666799_figure_3",
+      "item_type": "Figure",
+      "details": "Dose response of cancellous bone microarchitecture following proton or 56 Fe irradiation at 5 weeks after exposure (mice from Figure 1 A). Microarchitecture was assessed using microcomputed tomography and the parameters of ( A ) bone volume / total volume (BV/TV, %) and ( B ) trabecular number (Tb.N, 1/mm). Data are mean ± standard deviation, with n = 8/group. * denotes p ≤ 0.05 vs. age-matched sham control.",
+      "filename": null,
+      "relevance_score": 2
+    },
+    {
+      "source": "PMC5587110",
+      "item_id": "PMC5587110_figure_3",
+      "item_type": "Figure",
+      "details": "(A) qPCR assays targeting the E . coli 16S ribosomal gene were validated on the ground using seven tenfold dilutions of template to measure sensitivity and efficiency (inset). (B) Amplification curve from qPCR run conducted on the ISS with photo of a representative tube pre- and post- run in microgravity (inset). (C-F) qPCR amplification curves from the microgravity (C & D) and 1 g control (E & F) runs. All curves use the default SmartCycler values with the exception that the boxcar correction i",
+      "filename": null,
+      "relevance_score": 2
+    },
+    {
+      "source": "PMC4136787",
+      "item_id": "PMC4136787_figure_5",
+      "item_type": "Figure",
+      "details": "Note that mice occupy the floor grid before launch (upper row) and cling to the feeder (lower row) in microgravity. The same cages are shown.",
+      "filename": null,
+      "relevance_score": 1
+    },
+    {
+      "source": "PMC5666799",
+      "item_id": "PMC5666799_figure_2",
+      "item_type": "Figure",
+      "details": "Total Body Irradiation (TBI) experiment designs. ( A ) Experiments to determine whether TBI alters antioxidant gene expression in osteoblasts, osteoblastogenesis, and the structure of cancellous bone in an ion-dependent fashion at five weeks after proton or 56 Fe exposure and to determine the osteoblastogenic and structural sequelae of 56 Fe irradiation one year after exposure. At each endpoint, marrow cells were cultured for osteoblastogenesis. At 5 weeks post-irradiation, osteoblastogenic cult",
+      "filename": null,
+      "relevance_score": 1
+    },
+    {
+      "source": "PMC3630201",
+      "item_id": "PMC3630201_figure_2",
+      "item_type": "Figure",
+      "details": "Panel A displays a representative cancellous region near the femoral head growth plate (40×) from ground control mice, which is mostly free of TRAP-positive osteoclasts, whilst B displays a similar region from flight animals with numerous TRAP-positive osteoclasts. Analysis of osteoclastic activity in the trabecular region below the femoral head of the femur showed an increase in osteoclast numbers in the bone surface of the growth plate of flight samples compared to ground controls (9.99 Oc/mm ",
+      "filename": null,
+      "relevance_score": 1
+    },
+    {
+      "source": "PMC3630201",
+      "item_id": "PMC3630201_figure_4",
+      "item_type": "Figure",
+      "details": "Figures 2 A and 2B show X-ray phase contrast images of osteocytes viewed laterally and from the top, respectively and illustrate the flattened shape of osteocytic lacunae. For quantification of lacunar size we used X-Ray absorption images of lateral views of lacunae in ischial cortical bone from ground control ( C ) and spaceflight ( D ) animals (n = 7). We observed a 17% increase in lacunae area and a 14% increase in lacunae perimeter of flight animals compared to ground controls ( E ). We also",
+      "filename": null,
+      "relevance_score": 1
+    },
+    {
+      "source": "PMC5460236",
+      "item_id": "PMC5460236_figure_1",
+      "item_type": "Figure",
+      "details": "The NASA Life Sciences Translational Path. It moves from basic research to human exploration applications with bi-directionality options. As knowledge is applied along this path ( top arrows ) questions may arise that can best be addressed by more basic research ( bottom arrows ) in order to support further progress toward successful human exploration",
+      "filename": null,
+      "relevance_score": 0
+    },
+    {
+      "source": "PMC5460236",
+      "item_id": "PMC5460236_figure_2",
+      "item_type": "Figure",
+      "details": "Space Biology and Human Research Bi-directional Synergism. Basic Space Biology research is done mainly with lower-level model organisms, cells, and tissues. The HRP conducts biomedical science mainly with humans. They synergistically and bi-directionally collaborate in maximizing opportunities for translating a subset of that knowledge to optimize the health and safety of the crew via applications supporting medical operations",
+      "filename": null,
+      "relevance_score": 0
+    },
+    {
+      "source": "PMC4136787",
+      "item_id": "PMC4136787_figure_1",
+      "item_type": "Figure",
+      "details": "The pairs of bars on the (B) panel represent body weight before (left box) and after (right box) the corresponding experiment. Points represent individual mice data, boxes – lower to upper quartile, whiskers – minimum and maximum. Differences significant at p<0.05 are marked with an asterisk.",
+      "filename": null,
+      "relevance_score": 0
+    },
+    {
+      "source": "PMC4136787",
+      "item_id": "PMC4136787_figure_2",
+      "item_type": "Figure",
+      "details": "Total (A), center (B) and periphery (C) distance moved, rearing frequency (D), center entries frequency (E), time in center (F), latency to the first center zone entry (G) and grooming duration (H). SF mice displayed reduced activity compared to any of the control groups (GC, SFV or GCV). Mice housed in habitats (SF and GC) were reluctant to explore the center of the arena. Statistical analysis was performed using Mann-Whitney test (*−p<0.05, **−p<0.01, ***− p<0.005 and ****−p<0.0001, ns – not s",
+      "filename": null,
+      "relevance_score": 0
+    },
+    {
+      "source": "PMC4136787",
+      "item_id": "PMC4136787_figure_3",
+      "item_type": "Figure",
+      "details": "Mice of SF, SFV and backup SF groups were co-adapted in housing groups of 3 mice each, SF mice were adapted to paste food diet, and mice of in vivo subgroups passed through preliminary tests. After transportation to and adaptation at Baikonur, SF mice were flown aboard the Bion-M 1 satellite for 30 days. After landing mice were examined and transported to Moscow, where animals of the in vitro subgroup were dissected, while recovery dynamics was followed in the in-vivo subgroup before dissection ",
+      "filename": null,
+      "relevance_score": 0
+    },
+    {
+      "source": "PMC4136787",
+      "item_id": "PMC4136787_figure_4",
+      "item_type": "Figure",
+      "details": "Body weight (A), food (B) and water (C) consumption, feces (D) and urine (E) production. Differences significant at p<0.05 are marked with an asterisk. When the paste food diet with high water content was introduced mice displayed an increase in bodyweight, stopped drinking, while diuresis and feces weight were increased indicating excretion of excess water consumed with the paste diet.",
+      "filename": null,
+      "relevance_score": 0
+    },
+    {
+      "source": "PMC7998608",
+      "item_id": "PMC7998608_figure_1",
+      "item_type": "Figure",
+      "details": "Network-forming assays to test for vasculogenic ability. ( A ) Microscope images from in vitro angiogenesis assays. Scale bars = 300 μm. ( B ) Total network lengths of cytoplasmic extensions were measured ( n = 6). * p < 0.001 vs. the polystyrene-dish group.",
+      "filename": null,
+      "relevance_score": 0
+    },
+    {
+      "source": "PMC7998608",
+      "item_id": "PMC7998608_figure_2",
+      "item_type": "Figure",
+      "details": "Human adipose-derived stem cell capacity for multilineage differentiation under different culture conditions. ( A ) Microscope images of differential inductions toward adipocytes (oil red O stain), osteocytes (von Kossa stain) and chondrocytes (Alcian blue stain). Scale bars = 100 μm. ( B ) Quantitative analysis of cellular differentiations. The capacities for multilineage differentiations are indicated by measurements of accumulated lipid (adipogenesis); calcium deposition (osteogenesis); and m",
+      "filename": null,
+      "relevance_score": 0
+    },
+    {
+      "source": "PMC7998608",
+      "item_id": "PMC7998608_figure_3",
+      "item_type": "Figure",
+      "details": "Characterization of SSEA-3(+) human adipose-derived stem cells (hASCs) after exposure to various stress conditions ( n = 12). ( A ) Numbers of viable hASCs one day after stress exposure. ( B ) Number of SSEA-3(+) hASCs one day after stress exposure. There were no statistically significant differences between stressed cells and normal cells, with the exception of the mechanostress group which showed a significantly lower number of SSEA-3(+) cells (* p < 0.01). ( C ) Representative plots of flow c",
+      "filename": null,
+      "relevance_score": 0
+    },
+    {
+      "source": "PMC7998608",
+      "item_id": "PMC7998608_figure_4",
+      "item_type": "Figure",
+      "details": "Cellular analyses of human adipose-derived cells after seven days of culture under each of the six conditions ( n = 6). ( A ) Number of viable cells. Poly, polystyrene. ( B ) Number of viable SSEA-3(+) cells. * p < 0.01, ** p < 0.001 vs. polystyrene dish (control). ( C ) Representative plots of flow cytometry data.",
+      "filename": null,
+      "relevance_score": 0
+    },
+    {
+      "source": "PMC7998608",
+      "item_id": "PMC7998608_figure_5",
+      "item_type": "Figure",
+      "details": "Colony-forming assay results from human adipose-derived stem cells seeded initially 1 × 10 2 per well. ( A ) Microscopic colonies were stained with cresyl violet after ten days in culture. Scale bars = 1 cm. ( B ) Colony numbers for bead conditions and a non-bead condition ( n = 6). * p = 0.027, ** p = 0.025 vs. the polystyrene-dish group.",
+      "filename": null,
+      "relevance_score": 0
+    },
+    {
+      "source": "PMC8396460",
+      "item_id": "PMC8396460_figure_1",
+      "item_type": "Figure",
+      "details": "Schematic diagram of experiment design and workflow.",
+      "filename": null,
+      "relevance_score": 0
+    },
+    {
+      "source": "PMC8396460",
+      "item_id": "PMC8396460_figure_2",
+      "item_type": "Figure",
+      "details": "Predicted molecular interactions among DEGs from an oxidative stress PCR Array and p53 Signaling Pathway PCR Array using String Db (Refer to the Methods section for details on analysis). Thicker lines connecting genes represent greater confidence in molecular interactions.",
+      "filename": null,
+      "relevance_score": 0
+    },
+    {
+      "source": "PMC8396460",
+      "item_id": "PMC8396460_figure_3",
+      "item_type": "Figure",
+      "details": "Normalized expression levels of Nfe2l2 as measured by a separate RT-PCR assay. Each data point is shown. The middle lines indicate the geometric mean (normalized expression of 1 for Ground Control and 0.42 for Spaceflight group). Outer lines show the 95% confidence intervals. * Statistically significant by Mann–Whitney U test at p < 0.05, n = 4. The log2 (linear) normalized expression from the Ground Control and Flight groups were used in the Mann–Whitney U test.",
+      "filename": null,
+      "relevance_score": 0
+    },
+    {
+      "source": "PMC5666799",
+      "item_id": "PMC5666799_figure_1",
+      "item_type": "Figure",
+      "details": "In vitro irradiation effects on osteoblastogenesis. ( A ) Dose response curve of osteoprogenitor growth after exposure to radiation using low-LET 137 Cs or high-LET 56 Fe; ( B ) Addition of the antioxidant superoxide dismutase (SOD) and its prevention of the irradiation-induced decrement in cell growth. Data are shown normalized to the sham control (which is depicted by the dashed line at 1.0), expressed as mean ± standard deviation. * denotes p ≤ 0.05 versus the sham-irradiated control.",
+      "filename": null,
+      "relevance_score": 0
+    },
+    {
+      "source": "PMC5666799",
+      "item_id": "PMC5666799_figure_4",
+      "item_type": "Figure",
+      "details": "Irradiation perturbation of the marrow oxidative milieu, assessed by the antioxidant capacity of the extracellular fluid (ECF), in mice at one and seven days post exposure (following timeline in Figure 1 B). Mice were irradiated with 56 Fe at 5 or 200 cGy or protons at 10 or 200 cGy. Data are mean ± standard deviation. * p ≤ 0.05 versus sham control.",
+      "filename": null,
+      "relevance_score": 0
+    },
+    {
+      "source": "PMC5666799",
+      "item_id": "PMC5666799_figure_5",
+      "item_type": "Figure",
+      "details": "Longitudinal body mass measurements of 56 Fe-irradiated mice up to 1 year post-exposure (mice from Figure 1 A). Mice were irradiated on day 0 and shipping took place between days 6 and 8. Data are mean ± standard deviation with n = 13 per group.",
+      "filename": null,
+      "relevance_score": 0
+    },
+    {
+      "source": "PMC3630201",
+      "item_id": "PMC3630201_figure_1",
+      "item_type": "Figure",
+      "details": "The ischium of the pelvis, shown in orange ( A ), was analyzed using μCT (720 slices = 4.89 mm). The anatomical markers used for μCT analysis were (1) caudal apex of obturator foramen, (2) dorsal-most point of the ventral ramus of ischium, and (3) the ischial tuberosity ( A ) (For full details on anatomical markers see [74] ). The ischial cross-sectional geometry ( B ) was analyzed by length (a), the width at the midpoint (b) and at 1/3 distance from the obturator foramen (c); and the bend angle",
+      "filename": null,
+      "relevance_score": 0
+    },
+    {
+      "source": "PMC3630201",
+      "item_id": "PMC3630201_figure_3",
+      "item_type": "Figure",
+      "details": "RT-PCR analysis revealed significant alterations in many cell cycle molecules including a 3.31 fold up-regulation of p21 and down-regulation of p53 ( G ). Immunohistochemical analysis localized this overexpression of p21 to osteoblasts along the periosteal surface of the proximal femur ( A , ground control, B , flight). Interestingly, we also observed p21-positive nuclei in cross-sections and longitudinal sections of muscle fibers adjacent to the femur ( C–D , ground control, E–F , flight). *ind",
+      "filename": null,
+      "relevance_score": 0
+    },
+    {
+      "source": "PMC3630201",
+      "item_id": "PMC3630201_figure_5",
+      "item_type": "Figure",
+      "details": "RT-PCR analysis of revealed altered expression levels of key genes involved in osteogenic growth and proliferation including growth factors, Bmp4 and Tgfβ2, and transcription factors Vdr and Sox9 (A). Analysis of key mitogenic signal transduction pathways revealed alterations in gene expression of the MAPK pathway, whilst Pi3K and Akt signaling molecules were not changed statistically. We also observed significant up-regulation of the NFκB inhibitor, NFκBIa/IκBα (B).",
+      "filename": null,
+      "relevance_score": 0
+    },
+    {
+      "source": "PMC6813909",
+      "item_id": "PMC6813909_figure_1",
+      "item_type": "Figure",
+      "details": "Representative plots generated from mechanical testing of the vertebral specimens. ( A ) For monotonic compression testing, a force-displacement curve was used to calculate stiffness (K), ultimate force (F ult ), ultimate displacement (d ult ), and work to fracture (W; area in gray). ( B ) For cyclic testing, maximum apparent strain per cycle was plotted to obtain fatigue life (N f ), strain-to-failure (ε f ), and elastic stiffness (K elastic ), see [ 29 ] for details.",
+      "filename": null,
+      "relevance_score": 0
+    },
+    {
+      "source": "PMC6813909",
+      "item_id": "PMC6813909_figure_2",
+      "item_type": "Figure",
+      "details": "Output from the automated electrophoresis assay (collagen fragmentation). ( A ) A representative gel. ( B ) A representative electropherogram with the results of 0 and 17,000 Gy overlaid. The peak fluorescence unit found at 150 kDa for 17,000 Gy (red) is significantly lower compared to the 0 Gy control (blue).",
+      "filename": null,
+      "relevance_score": 0
+    },
+    {
+      "source": "PMC6813909",
+      "item_id": "PMC6813909_figure_3",
+      "item_type": "Figure",
+      "details": "Effect of ex vivo x-ray radiation on mechanical (monotonic vertebral strength, ultimate strain and stiffness; cyclic fatigue life), biochemical (collagen crosslink AGEs and collagen fragmentation), and micro-CT (Tb.BV/TV) properties of mouse lumbar vertebrae. Data are shown as least-square means; error bars represent 95% confidence intervals. † indicates cycles to failure not measured. * p < 0.05 using Dunnett’s post-hoc test; # p < 0.05 using Steel’s post-hoc test.",
+      "filename": null,
+      "relevance_score": 0
+    },
+    {
+      "source": "PMC6813909",
+      "item_id": "PMC6813909_figure_4",
+      "item_type": "Figure",
+      "details": "Comparison of vertebral strength with two primary mechanisms of collagen degradation: (1) collagen crosslinks represented by AGEs, and (2) collagen fragmentation indicated by a lower fluorescence unit (FU) value indicating less collagen with a nominal chain length, by radiation dose. Data were normalized by the mean of their respective 0 Gy control, and shown as normalized least-square means, with error bars signifying 95% confidence intervals analyzed by ANOVA with Dunnett’s post-hoc test, p < ",
+      "filename": null,
+      "relevance_score": 0
+    },
+    {
+      "source": "PMC6222041",
+      "item_id": "PMC6222041_figure_1",
+      "item_type": "Figure",
+      "details": "Machining of a parallel-planed vertebral body. A: A 3D-printed, disposable, plastic jig was designed to securely grip the specimen during machining. A vertebra is placed into the jig using a snugly fit, metal alignment pin (gold) through the vertebral foramen (pin diameter 0.9–1 mm) and sits in a diameter-matched channel. The spinous process is oriented into the jig's shallow well, which is then filled with PMMA (blue) to secure the vertebra. B: Once the PMMA is set, the pin is removed and two p",
+      "filename": null,
+      "relevance_score": 0
+    },
+    {
+      "source": "PMC6222041",
+      "item_id": "PMC6222041_figure_2",
+      "item_type": "Figure",
+      "details": "Experimental test set-up for fatigue test shown with spherically-seated upper platen and specimen after preparation.",
+      "filename": null,
+      "relevance_score": 0
+    },
+    {
+      "source": "PMC6222041",
+      "item_id": "PMC6222041_figure_3",
+      "item_type": "Figure",
+      "details": "Applied force versus cycles to failure for the three methods. Two different F-N responses were found for the literature methods; by contrast, fatigue life was approximately constant for the new method. p < 0.05 for regression.",
+      "filename": null,
+      "relevance_score": 0
+    },
+    {
+      "source": "PMC6222041",
+      "item_id": "PMC6222041_figure_4",
+      "item_type": "Figure",
+      "details": "Representative sample of a mouse vertebral body after all specimen preparation. Cranial and caudal cross-sections shown at 10-μm voxel resolution.",
+      "filename": null,
+      "relevance_score": 0
+    },
+    {
+      "source": "PMC6222041",
+      "item_id": "PMC6222041_figure_5",
+      "item_type": "Figure",
+      "details": "A: Specimen-specific cyclic loading force and number of cycles to failure, or fatigue life for each method. Error bars represent standard deviations. Standard deviation of the cyclic loading force was significantly lower for the K FEA method compared to both other methods ( p < 0.01). Standard deviation of the fatigue life was significantly lower for the K FEA method compared to both other methods ( p < 0.01). The mean value for cyclic loading force was the same for all methods. The mean value f",
+      "filename": null,
+      "relevance_score": 0
+    },
+    {
+      "source": "PMC5587110",
+      "item_id": "PMC5587110_figure_1",
+      "item_type": "Figure",
+      "details": "Isolation and purification of RNA from biological tissues on–orbit starts with introduction of cells or tissues for lysis and homogenization into the Sample Preparation Module (SPM), followed by RNA binding to an affinity column, washing, and elution from the module. A Pipette Loader (PL) tool is provided for bubble free fluid transfer to a repeater pipette. This is then used to dispense accurate volumes of purified RNA into a centrifuge rotor/rack of lyophilized reagent tubes with enzymes and r",
+      "filename": null,
+      "relevance_score": 0
+    },
+    {
+      "source": "PMC5587110",
+      "item_id": "PMC5587110_figure_4",
+      "item_type": "Figure",
+      "details": "A) On-orbit E . coli RNA isolation using the SPM inside the DGB, B) filling tubes using the repeater pipette, C) Rotor centrifugation using the ISS cordless drill D) SmartCycler and DGB set up. Image credits: NASA.",
+      "filename": null,
+      "relevance_score": 0
+    },
+    {
+      "source": "PMC5587110",
+      "item_id": "PMC5587110_figure_5",
+      "item_type": "Figure",
+      "details": "(A) HEX amplification curves when our modified septa caps are used. (B) HEX amplification curves from tubes sealed with the standard commercial SmartTube Caps. Post run photos of representative tubes are shown above.",
+      "filename": null,
+      "relevance_score": 0
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+[
+    {
+        "id": "PAPER-001",
+        "title": "Deep Learning for Climate Forecasting",
+        "link": "https://arxiv.org/html/2501.06907v1",
+        "authors": [
+            "Alice Smith",
+            "John Doe"
+        ],
+        "year": 2021,
+        "type": "Journal Article",
+        "institution": "MIT",
+        "country": "USA",
+        "abstract": "We propose a deep learning model for predicting climate patterns...",
+        "keywords_original": [
+            "deep learning",
+            "climate change",
+            "forecasting"
+        ],
+        "keywords_extracted": [
+            "neural networks",
+            "temperature prediction",
+            "time series"
+        ],
+        "topic_id": 1,
+        "topic_label": "AI for Climate",
+        "cluster_embedding": [
+            0.12,
+            -0.34,
+            0.56
+        ],
+        "similar_papers": [
+            "PAPER-002"
+        ],
+        "citations_count": 52,
+        "downloads_count": 340,
+        "journal_impact_factor": 8.1,
+        "derived_metrics": {
+            "is_emerging_topic": true,
+            "novelty_score": 0.82,
+            "influential_score": 0.74
+        }
+    },
+    {
+        "id": "PAPER-002",
+        "title": "Renewable Energy Storage Systems",
+        "link": "https://arxiv.org/html/2501.06907v1",
+        "authors": [
+            "Jane Roe",
+            "John Doe"
+        ],
+        "year": 2019,
+        "type": "Conference Paper",
+        "institution": "Stanford University",
+        "country": "USA",
+        "abstract": "This paper reviews storage technologies for renewable energy integration...",
+        "keywords_original": [
+            "renewable energy",
+            "batteries",
+            "storage"
+        ],
+        "keywords_extracted": [
+            "solar power",
+            "battery efficiency",
+            "grid integration"
+        ],
+        "topic_id": 2,
+        "topic_label": "Renewable Energy",
+        "cluster_embedding": [
+            -0.22,
+            0.45,
+            -0.67
+        ],
+        "similar_papers": [
+            "PAPER-001",
+            "PAPER-003"
+        ],
+        "citations_count": 34,
+        "downloads_count": 210,
+        "journal_impact_factor": null,
+        "derived_metrics": {
+            "is_emerging_topic": false,
+            "novelty_score": 0.65,
+            "influential_score": 0.58
+        }
+    },
+    {
+        "id": "PAPER-003",
+        "title": "AI Applications in Healthcare Diagnostics",
+        "link": "https://arxiv.org/html/2501.06907v1",
+        "authors": [
+            "Alice Smith",
+            "Raj Patel"
+        ],
+        "year": 2023,
+        "type": "Journal Article",
+        "institution": "Oxford University",
+        "country": "UK",
+        "abstract": "Exploring machine learning models for early disease detection and diagnostics...",
+        "keywords_original": [
+            "AI",
+            "healthcare",
+            "diagnostics"
+        ],
+        "keywords_extracted": [
+            "disease prediction",
+            "medical imaging",
+            "deep learning"
+        ],
+        "topic_id": 3,
+        "topic_label": "AI in Healthcare",
+        "cluster_embedding": [
+            0.77,
+            -0.12,
+            0.44
+        ],
+        "similar_papers": [
+            "PAPER-001"
+        ],
+        "citations_count": 12,
+        "downloads_count": 95,
+        "journal_impact_factor": 5.3,
+        "derived_metrics": {
+            "is_emerging_topic": true,
+            "novelty_score": 0.91,
+            "influential_score": 0.40
+        }
+    }
+]
