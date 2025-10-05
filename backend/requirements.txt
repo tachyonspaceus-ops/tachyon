@@ -1,0 +1,17 @@
+numpy
+pandas
+neo4j
+pydantic
+fastapi
+uvicorn[standard]
+pytest
+groq
+pillow
+matplotlib
+beautifulsoup4
+lxml
+requests
+python-dotenv
+pymongo
+python-multipart
+scikit-learn

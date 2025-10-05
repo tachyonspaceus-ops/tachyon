@@ -1,0 +1,12 @@
+.venv
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+.env
+*.csv
+scraped_content
+.DS_Store
+*.json
+docker_push.sh

@@ -1,0 +1,374 @@
+Paper_ID,Paper_Title,Research_Category
+PMC5460236,"From the bench to exploration medicine: NASA life sciences translational research for human exploration and habitation missions",Mission_Planning_and_Policy
+PMC11988870,"Microgravity and Cellular Biology: Insights into Cellular Responses and Implications for Human Health",Cellular_and_Molecular_Biology
+PMC4136787,"Mice in Bion-M 1 Space Mission: Training and Selection",Animal_Models_and_Physiology
+PMC5666799,"Dose- and Ion-Dependent Effects in the Oxidative Stress Response to Space-Like Radiation Exposure in the Skeletal System",Radiation_Biology
+PMC6222041,"High-precision method for cyclic loading of small-animal vertebrae to assess bone quality",Musculoskeletal_System
+PMC3630201,"Microgravity Induces Pelvic Bone Loss through Osteoclastic Activity, Osteocytic Osteolysis, and Osteoblastic Cell Cycle Inhibition by CDKN1a/p21",Musculoskeletal_System
+PMC7998608,"Selective Proliferation of Highly Functional Adipose-Derived Stem Cells in Microgravity Culture with Stirred Microspheres",Cellular_and_Molecular_Biology
+PMC8396460,"Spaceflight Modulates the Expression of Key Oxidative Stress and Cell Cycle Related Genes in Heart",Cardiovascular_System
+PMC5587110,"Microgravity validation of a novel system for RNA isolation and multiplex quantitative real time PCR analysis of gene expression on the International Space Station",Technology_and_Methods
+PMC6813909,"Effects of ex vivo Ionizing Radiation on Collagen Structure and Whole-Bone Mechanical Properties of Mouse Vertebrae",Radiation_Biology
+PMC11166968,"Ethical considerations for the age of non-governmental space exploration",Mission_Planning_and_Policy
+PMC5052530,"Cytoskeletal Configuration Modulates Mechanically Induced Changes in Mesenchymal Stem Cell Osteogenesis, Morphology, and Stiffness",Cellular_and_Molecular_Biology
+PMC8537831,"Spatial Characterization of Microbial Communities on Multi-Species Leafy Greens Grown Simultaneously in the Vegetable Production Systems on the International Space Station",Plant_Biology_and_Agriculture
+PMC4033213,"Genomic stability in response to high versus low linear energy transfer radiation in Arabidopsis thaliana",Plant_Biology_and_Agriculture
+PMC4290804,"Spaceflight Induces Specific Alterations in the Proteomes of Arabidopsis",Plant_Biology_and_Agriculture
+PMC6348315,"A member of the CONSTANS-Like protein family is a putative regulator of reactive oxygen species homeostasis and spaceflight physiological adaptation",Plant_Biology_and_Agriculture
+PMC4228280,"Effect of spaceflight on Pseudomonas aeruginosa final cell density is modulated by nutrient and oxygen availability",Microbiology_and_Infection
+PMC11166648,"Direct RNA sequencing of astronaut blood reveals spaceflight-associated m6A increases and hematopoietic transcriptional responses",Immune_System_and_Hematology
+PMC10386755,"Sequencing the Genomes of the First Terrestrial Fungal Lineages: What Have We Learned?",Microbiology_and_Infection
+PMC5397022,"Transcriptome and proteome responses in RNAlater preserved tissue of Arabidopsis thaliana",Plant_Biology_and_Agriculture
+PMC11166946,"Aging and putative frailty biomarkers are altered by spaceflight",Animal_Models_and_Physiology
+PMC7067979,"Microbiological and Nutritional Analysis of Lettuce Crops Grown on the International Space Station",Plant_Biology_and_Agriculture
+PMC4902601,"Pectin Methylesterification Impacts the Relationship between Photosynthesis and Plant Growth",Plant_Biology_and_Agriculture
+PMC5864415,"KatharoSeq Enables High-Throughput Microbiome Analysis from Low-Biomass Samples",Technology_and_Methods
+PMC5515531,"Exposure of Mycobacterium marinum to low-shear modeled microgravity: effect on growth, the transcriptome and survival under stress",Microbiology_and_Infection
+PMC11094041,"Inspiration4 data access through the NASA Open Science Data Repository",Mission_Planning_and_Policy
+PMC10926278,"Correction to 'Adaptation to full weight‐bearing following disuse in rats: The impact of biological sex on musculoskeletal recovery'",Musculoskeletal_System
+PMC5866446,"Effects of age and exercise training on coronary microvascular smooth muscle phenotype and function",Cardiovascular_System
+PMC7324008,"SIMULATED MICROGRAVITY ENHANCES OLIGODENDROCYTE MITOCHONDRIAL FUNCTION AND LIPID METABOLISM",Nervous_System
+PMC3981873,"INTER-REGULATION OF THE UNFOLDED PROTEIN RESPONSE AND AUXIN SIGNALING",Plant_Biology_and_Agriculture
+PMC6753329,"Influence of Social Isolation During Prolonged Simulated Weightlessness by Hindlimb Unloading",Animal_Models_and_Physiology
+PMC10342025,"The Impact of SRT2104 on Skeletal Muscle Mitochondrial Function, Redox Biology, and Loss of Muscle Mass in Hindlimb Unloaded Rats",Musculoskeletal_System
+PMC8211661,"Evaluating the lettuce metatranscriptome with MinION sequencing for future spaceflight food production applications",Plant_Biology_and_Agriculture
+PMC3962621,"EUK-134 ameliorates nNOSμ translocation and skeletal muscle fiber atrophy during short-term mechanical unloading",Musculoskeletal_System
+PMC8509868,"RNAseq and RNA molecular barcoding reveal differential gene expression in cortical bone following hindlimb unloading in female mice",Musculoskeletal_System
+PMC4960141,"Establishment and characterization of DB-1: a leptin receptor-deficient murine macrophage cell line",Cellular_and_Molecular_Biology
+PMC10628120,"Phylogenomics, phenotypic, and functional traits of five novel (Earth-derived) bacterial species isolated from the International Space Station and their prevalence in metagenomes",Microbiology_and_Infection
+PMC7733874,"A New Era for Space Life Science: International Standards for Space Omics Processing",Technology_and_Methods
+PMC3040128,"AtRabD2b and AtRabD2c have overlapping functions in pollen development and pollen tube growth",Plant_Biology_and_Agriculture
+PMC4985531,"Hypothalamic Leptin Gene Therapy Reduces Bone Marrow Adiposity in ob/ob Mice Fed Regular and High-Fat Diets",Musculoskeletal_System
+PMC4469364,"Expressing and Characterizing Mechanosensitive Channels in Xenopus Oocytes",Cellular_and_Molecular_Biology
+PMC5659752,"Novel organelles with elements of bacterial and eukaryotic secretion systems weaponize parasites of Drosophila",Microbiology_and_Infection
+PMC7317102,"Draft Genome Sequences of Tremellomycetes Strains Isolated from the International Space Station",Microbiology_and_Infection
+PMC9163032,"αKlotho decreases after reduced weight-bearing from both spaceflight and hindlimb unloading",Musculoskeletal_System
+PMC6204695,"Modeling Host-Pathogen Interactions in the Context of the Microenvironment: Three-Dimensional Cell Culture Comes of Age",Technology_and_Methods
+PMC5996828,"Phenotypic characterization of an Arabidopsis T-DNA insertion line SALK_063500",Plant_Biology_and_Agriculture
+PMC6131065,"Response of the mouse sublingual gland to spaceflight",Animal_Models_and_Physiology
+PMC6143729,"Characterization of Aspergillus niger Isolated from the International Space Station",Microbiology_and_Infection
+PMC6321533,"Effects of Space Flight on Mouse Liver versus Kidney: Gene Pathway Analyses",Animal_Models_and_Physiology
+PMC10344948,"Caenorhabditis elegans in microgravity: An omics perspective",Animal_Models_and_Physiology
+PMC8444978,"Draft Genome Sequences of Fungi Isolated from the International Space Station during the Microbial Tracking-2 Experiment",Microbiology_and_Infection
+PMC4631774,"Focal enhancement of the skeleton to exercise correlates with responsivity of bone marrow mesenchymal stem cells rather than peak external forces",Musculoskeletal_System
+PMC4035928,"Salt stress-induced Ca2+ waves are associated with rapid, long-distance root-to-shoot signaling in plants",Plant_Biology_and_Agriculture
+PMC8323809,"The rapid diagnosis and effective inhibition of coronavirus using spike antibody attached gold nanoparticles",Technology_and_Methods
+PMC3067220,"Transcriptional and Proteomic Responses of Pseudomonas aeruginosa PAO1 to Spaceflight Conditions Involve Hfq Regulation and Reveal a Role for Oxygen",Microbiology_and_Infection
+PMC6865368,"Thermoneutral housing attenuates premature cancellous bone loss in male C57BL/6J mice",Musculoskeletal_System
+PMC11930778,"Possible roles of CAHS proteins from Tardigrade in osmotic stress tolerance in mammalian cells",Cellular_and_Molecular_Biology
+PMC10138634,"Evidence of Spaceflight-Induced Adverse Effects on Photoreceptors and Retinal Function in the Mouse Eye",Nervous_System
+PMC7555395,"Simultaneous Exposure of Cultured Human Lymphoblastic Cells to Simulated Microgravity and Radiation Increases Chromosome Aberrations",Radiation_Biology
+PMC10370681,"Wild mouse gut microbiota limits initial tuberculosis infection in BALB/c mice",Microbiology_and_Infection
+PMC7251690,"Spaceflight induces novel regulatory responses in Arabidopsis seedling as revealed by combined proteomic and transcriptomic analyses",Plant_Biology_and_Agriculture
+PMC3509447,"Hypergravity disruption of homeorhetic adaptations to lactation in rat dams include changes in circadian clocks",Animal_Models_and_Physiology
+PMC4618186,"Unfolded protein response in plants: one master, many questions",Plant_Biology_and_Agriculture
+PMC3615599,"Differential effects of aging and exercise on intra-abdominal adipose arteriolar function and blood flow regulation",Cardiovascular_System
+PMC9746133,"Spatial omics technologies at multimodal and single cell/subcellular level",Technology_and_Methods
+PMC7677455,"Assessing the Risk of Transfer of Microorganisms at the International Space Station Due to Cargo Delivery by Commercial Resupply Vehicles",Microbiology_and_Infection
+PMC6876156,"Swim exercise in Caenorhabditis elegans extends neuromuscular and gut healthspan, enhances learning ability, and protects against neurodegeneration",Animal_Models_and_Physiology
+PMC8185232,"New Insights Into Lignification via Network and Multi-Omics Analyses of Arogenate Dehydratase Knock-Out Mutants in Arabidopsis thaliana",Plant_Biology_and_Agriculture
+PMC3911009,"Resistance of Bacillus subtilis Spore DNA to Lethal Ionizing Radiation Damage Relies Primarily on Spore Core Components and DNA Repair, with Minor Effects of Oxygen Radical Detoxification",Radiation_Biology
+PMC9445043,"Microgravity enhances the phenotype of Arabidopsis zigzag-1 and reduces the Wortmannin-induced vacuole fusion in root cells",Plant_Biology_and_Agriculture
+PMC4378170,"Galactose-Depleted Xyloglucan Is Dysfunctional and Leads to Dwarfism in Arabidopsis",Plant_Biology_and_Agriculture
+PMC6981245,"Effects of Spaceflight on the Mouse Submandibular Gland",Animal_Models_and_Physiology
+PMC3665236,"Multi-analyte Biochip (MAB) Based on All-solid-state Ion-selective Electrodes (ASSISE) for Physiological Research",Technology_and_Methods
+PMC7055474,"In situ Linkage of Fungal and Bacterial Proliferation to Microbiologically Influenced Corrosion in B20 Biodiesel Storage Tanks",Microbiology_and_Infection
+PMC10996920,"An Analysis of the Effects of Spaceflight and Vaccination on Antibody Repertoire Diversity",Immune_System_and_Hematology
+PMC2910419,"DEVELOPMENT OF OTOLITH RECEPTORS IN JAPANESE QUAIL",Animal_Models_and_Physiology
+PMC7000411,"Spaceflight and simulated microgravity conditions increase virulence of Serratia marcescens in the Drosophila melanogaster infection model",Microbiology_and_Infection
+PMC8739323,"The smallest space miners: principles of space biomining",Mission_Planning_and_Policy
+PMC5488280,"Osteocyte Apoptosis Caused by Hindlimb Unloading is Required to Trigger Osteocyte RANKL Production and Subsequent Resorption of Cortical and Trabecular Bone in Mice Femurs",Musculoskeletal_System
+PMC11940681,"37-Day microgravity exposure in 16-Week female C57BL/6J mice is associated with bone loss specific to weight-bearing skeletal sites",Musculoskeletal_System
+PMC6343501,"The multiscale structural and mechanical effects of mouse supraspinatus muscle unloading on the mature enthesis",Musculoskeletal_System
+PMC9023564,"Emergence of novel cephalopod gene regulation and expression through large-scale genome reorganization",Animal_Models_and_Physiology
+PMC7954810,"Effects of spaceflight aboard the International Space Station on mouse estrous cycle and ovarian gene expression",Animal_Models_and_Physiology
+PMC6213004,"Reactivation of Latent Epstein-Barr Virus: A Comparison after Exposure to Gamma, Proton, Carbon, and Iron Radiation",Radiation_Biology
+PMC5761896,"Characterization of the naive murine antibody repertoire using unamplified high-throughput sequencing",Immune_System_and_Hematology
+PMC3166430,"Spatial and temporal characteristics of vestibular convergence",Nervous_System
+PMC5443495,"Is spaceflight-induced immune dysfunction linked to systemic changes in metabolism?",Immune_System_and_Hematology
+PMC3792163,"Correction: Changes in Mouse Thymus and Spleen after Return from the STS-135 Mission in Space",Immune_System_and_Hematology
+PMC4135744,"Exposure of Bacillus subtilis to Low Pressure (5 Kilopascals) Induces Several Global Regulons, Including Those Involved in the SigB-Mediated General Stress Response",Microbiology_and_Infection
+PMC10285634,"Toward countering muscle and bone loss with spaceflight: GSK3 as a potential target",Musculoskeletal_System
+PMC10030976,"Toward sustainable space exploration: a roadmap for harnessing the power of microorganisms",Mission_Planning_and_Policy
+PMC9862956,"A Compact Imaging Platform for Conducting C. elegans Phenotypic Assays on Earth and in Spaceflight",Technology_and_Methods
+PMC10020673,"Microbial isolation and characterization from two flex lines from the urine processor assembly onboard the international space station",Microbiology_and_Infection
+PMC11500582,"Identification of a novel Golgi-localized putative glycosyltransferase protein in Arabidopsis thaliana",Plant_Biology_and_Agriculture
+PMC7756143,"RNAseq Analysis of Rodent Spaceflight Experiments Is Confounded by Sample Collection Techniques",Technology_and_Methods
+PMC10813126,"Metabolomic Profiling of the Secretome from Human Neural Stem Cells Flown into Space",Nervous_System
+PMC7010715,"Brassinosteroids Inhibit Autotropic Root Straightening by Modifying Filamentous-Actin Organization and Dynamics",Plant_Biology_and_Agriculture
+PMC7996555,"Network Analysis of Gene Transcriptions of Arabidopsis thaliana in Spaceflight Microgravity",Plant_Biology_and_Agriculture
+PMC5933128,"Reduced Arogenate Dehydratase Expression: Ramifications for Photosynthesis and Metabolism",Plant_Biology_and_Agriculture
+PMC10063413,"Small changes in thermoregulation influence cancellous bone turnover balance in distal femur metaphysis in growing female mice",Musculoskeletal_System
+PMC6124165,"Treatment With a Soluble Bone Morphogenetic Protein Type 1A Receptor (BMPR1A) Fusion Protein Increases Bone Mass and Bone Formation in Mice Subjected to Hindlimb Unloading",Musculoskeletal_System
+PMC6706399,"Longitudinal time course of muscle impairments during partial weight-bearing in rats",Musculoskeletal_System
+PMC4349987,"Proteomic Study of Microsomal Proteins Reveals a Key Role for Arabidopsis Annexin 1 in Mediating Heat Stress-Induced Increase in Intracellular Calcium Levels",Plant_Biology_and_Agriculture
+PMC4682325,"Transcriptional and Hormonal Regulation of Gravitropism of Woody Stems in Populus",Plant_Biology_and_Agriculture
+PMC8886715,"Blocking SARS-CoV-2 Delta Variant (B.1.617.2) Spike Protein Receptor-Binding Domain Binding with the ACE2 Receptor of the Host Cell and Inhibiting Virus Infections Using Human Host Defense Peptide-Conjugated Graphene Quantum Dots",Technology_and_Methods
+PMC7555797,"Changes in Nuclear Shape and Gene Expression in Response to Simulated Microgravity Are LINC Complex-Dependent",Cellular_and_Molecular_Biology
+PMC7162976,"Dietary countermeasure mitigates simulated spaceflight-induced osteopenia in mice",Musculoskeletal_System
+PMC12008199,"Mechanosensing antagonizes ethylene signaling to promote root gravitropism in rice",Plant_Biology_and_Agriculture
+PMC6204554,"Influence of Magnitude and Duration of Altered Gravity and Readaptation to 1 g on the Structure and Function of the Utricle in Toadfish, Opsanus tau",Animal_Models_and_Physiology
+PMC4653813,"Spaceflight and hind limb unloading induce similar changes in electrical impedance characteristics of mouse gastrocnemius muscle",Musculoskeletal_System
+PMC5389344,"Bone Marrow Adipose Tissue Deficiency Increases Disuse-Induced Bone Loss in Male Mice",Musculoskeletal_System
+PMC3982735,"Ethylene-Induced Flavonol Accumulation in Guard Cells Suppresses Reactive Oxygen Species and Moderates Stomatal Aperture",Plant_Biology_and_Agriculture
+PMC10800490,"Conserved plant transcriptional responses to microgravity from two consecutive spaceflight experiments",Plant_Biology_and_Agriculture
+PMC9640571,"Microfluidics-integrated spaceflight hardware for measuring muscle strength of Caenorhabditis elegans on the International Space Station",Technology_and_Methods
+PMC10284894,"Microbial applications for sustainable space exploration beyond low Earth orbit",Mission_Planning_and_Policy
+PMC7261848,"Competitive Growth Assay of Mutagenized Chlamydomonas reinhardtii Compatible With the International Space Station Veggie Plant Growth Chamber",Plant_Biology_and_Agriculture
+PMC5578834,"Draft Genome Sequence of Solibacillus kalamii, Isolated from an Air Filter Aboard the International Space Station",Microbiology_and_Infection
+PMC11593819,"Artificial Gravity Attenuates the Transcriptomic Response to Spaceflight in the Optic Nerve and Retina",Nervous_System
+PMC4150462,"Endoplasmic reticulum—shape and function in stress translation",Cellular_and_Molecular_Biology
+PMC4321547,"Natural variation in the expression of ORGANIC CATION TRANSPORTER 1 affects root length responses to cadaverine in Arabidopsis",Plant_Biology_and_Agriculture
+PMC6013642,"Draft Genome Sequence of a Clinical Isolate of Fusarium fujikuroi Isolated from a Male Patient with Acute Myeloid Leukemia",Microbiology_and_Infection
+PMC5116466,"Corrigendum: High atomic weight, high-energy radiation (HZE) induces transcriptional responses shared with conventional stresses in addition to a core 'DSB' response specific to clastogenic treatments",Radiation_Biology
+PMC11484870,"Author Correction: To boldly go where no microRNAs have gone before: spaceflight impact on risk for small-for-gestational-age infants",Animal_Models_and_Physiology
+PMC6091969,"Macrophages inhibit Aspergillus fumigatus germination and neutrophil-mediated fungal killing",Immune_System_and_Hematology
+PMC4169763,"Exercise Training Augments Regional Bone and Marrow Blood Flow during Exercise",Musculoskeletal_System
+PMC3251573,"New Insights into the Bacterial Fitness-Associated Mechanisms Revealed by the Characterization of Large Plasmids of an Avian Pathogenic E. coli",Microbiology_and_Infection
+PMC10503492,"Artificial Gravity Partially Protects Space-induced Neurological Deficits in Drosophila melanogaster",Nervous_System
+PMC10422843,"Genomic characterization and radiation tolerance of Naganishia kalamii sp. nov. and Cystobasidium onofrii sp. nov. from Mars 2020 mission assembly facilities",Radiation_Biology
+PMC9365836,"Characterization of gene expression profiles in the mouse brain after 35 days of spaceflight mission",Nervous_System
+PMC7530743,"NemaLife chip: a micropillar-based microfluidic culture device optimized for aging studies in crawling C. elegans",Technology_and_Methods
+PMC3337602,"Low-Dose, Ionizing Radiation and Age-Related Changes in Skeletal Microarchitecture",Radiation_Biology
+PMC5748516,"A novel blue-light phototropic response is revealed in roots of Arabidopsis thaliana in microgravity",Plant_Biology_and_Agriculture
+PMC7937622,"MARSBOx: Fungal and Bacterial Endurance From a Balloon-Flown Analog Mission in the Stratosphere",Microbiology_and_Infection
+PMC5485990,"Transcriptomics, NF-κB Pathway, and Their Potential Spaceflight-Related Health Consequences",Cellular_and_Molecular_Biology
+PMC3545801,"Growth of Carnobacterium spp. from permafrost under low pressure, temperature, and anoxic atmosphere has implications for Earth microbes on Mars",Microbiology_and_Infection
+PMC11470607,"Over-activation of iNKT cells aggravate lung injury in bronchopulmonary dysplasia mice",Immune_System_and_Hematology
+PMC3258067,"Effects of mechanostimulation on gravitropism and signal persistence in flax roots",Plant_Biology_and_Agriculture
+PMC5865701,"Vive la radiorésistance!: converging research in radiobiology and biogerontology to enhance human radioresistance for deep space exploration and colonization",Radiation_Biology
+PMC4936552,"A ROS-Assisted Calcium Wave Dependent on the AtRBOHD NADPH Oxidase and TPC1 Cation Channel Propagates the Systemic Response to Salt Stress",Plant_Biology_and_Agriculture
+PMC9953463,"Transcriptomic Effects on the Mouse Heart Following 30 Days on the International Space Station",Cardiovascular_System
+PMC7382458,"Sierra Nevada sweep: metagenomic measurements of bioaerosols vertically distributed across the troposphere",Microbiology_and_Infection
+PMC4923109,"Cultivation of Staphylococcus epidermidis in the Human Spaceflight Environment Leads to Alterations in the Frequency and Spectrum of Spontaneous Rifampicin-Resistance Mutations in the rpoB Gene",Microbiology_and_Infection
+PMC8213760,"Evidence for increased thermogenesis in female C57BL/6J mice housed aboard the international space station",Animal_Models_and_Physiology
+PMC10846184,"Metabolic model predictions enable targeted microbiome manipulation through precision prebiotics",Microbiology_and_Infection
+PMC9856674,"Transcriptomic Signature of the Simulated Microgravity Response in Caenorhabditis elegans and Comparison to Spaceflight Experiments",Animal_Models_and_Physiology
+PMC5568470,"Prolonged Exposure to Particulate Chromate Inhibits RAD51 Nuclear Import Mediator Proteins",Radiation_Biology
+PMC8086211,"Draft Genome Sequences of Various Bacterial Phyla Isolated from the International Space Station",Microbiology_and_Infection
+PMC7285199,"Tart Cherry Increases Lifespan in Caenorhabditis elegans by Altering Metabolic Signaling Pathways",Animal_Models_and_Physiology
+PMC8131644,"Spaceflight and hind limb unloading induces an arthritic phenotype in knee articular cartilage and menisci of rodents",Musculoskeletal_System
+PMC9605285,"Red Light Enhances Plant Adaptation to Spaceflight and Mars g-Levels",Plant_Biology_and_Agriculture
+PMC6137544,"Spaceflight impairs antigen-specific tolerance induction in vivo and increases inflammatory cytokines",Immune_System_and_Hematology
+PMC7171750,"The influence of spaceflight on the astronaut salivary microbiome and the search for a microbiome biomarker for viral reactivation",Microbiology_and_Infection
+PMC2998437,"S. aureus MscL Is a Pentamer In Vivo but of Variable Stoichiometries In Vitro: Implications for Detergent-Solubilized Membrane Proteins",Cellular_and_Molecular_Biology
+PMC4647464,"An extensive allelic series of Drosophila kae1 mutants reveals diverse and tissue-specific requirements for t6A biogenesis",Animal_Models_and_Physiology
+PMC5821596,"Comparative transcriptomics indicate changes in cell wall organization and stress response in seedlings during spaceflight",Plant_Biology_and_Agriculture
+PMC6599637,"Knee and Hip Joint Cartilage Damage from Combined Spaceflight Hazards of Low-Dose Radiation Less than 1 Gy and Prolonged Hindlimb Unloading",Musculoskeletal_System
+PMC5672023,"Adaptive Changes in the Vestibular System of Land Snail to a 30-Day Spaceflight and Readaptation on Return to Earth",Animal_Models_and_Physiology
+PMC12040010,"Cryptococcus albidus meningitis: A case report and literature review",Microbiology_and_Infection
+PMC6201722,"Utilization of single‐image normalized difference vegetation index (SI‐NDVI) for early plant stress detection",Plant_Biology_and_Agriculture
+PMC5648920,"Cultivation in Space Flight Produces Minimal Alterations in the Susceptibility of Bacillus subtilis Cells to 72 Different Antibiotics and Growth-Inhibiting Compounds",Microbiology_and_Infection
+PMC3564669,"Failure to Generate Bone Marrow Adipocytes Does Not Protect Mice from Ovariectomy-Induced Osteopenia",Musculoskeletal_System
+PMC4012541,"Molecular mechanisms underlying the enhanced functions of three-dimensional hepatocyte aggregates",Cellular_and_Molecular_Biology
+PMC2824534,"In vitro generation of mechanically functional cartilage grafts based on adult human stem cells and 3D-woven poly(ε-caprolactone) scaffolds",Technology_and_Methods
+PMC4776492,"REDUCED CHLOROPLAST COVERAGE genes from Arabidopsis thaliana help to establish the size of the chloroplast compartment",Plant_Biology_and_Agriculture
+PMC9139491,"Spaceflight-Associated Vascular Remodeling and Gene Expression in Mouse Calvaria",Cardiovascular_System
+PMC8412175,"Human Neural Stem Cells Flown into Space Proliferate and Generate Young Neurons",Nervous_System
+PMC3329368,"Release of extracellular purines from plant roots and effect on ion fluxes",Plant_Biology_and_Agriculture
+PMC10719374,"Explainable machine learning identifies multi-omics signatures of muscle response to spaceflight in mice",Musculoskeletal_System
+PMC11953390,"Identification of therapeutic targets for chronic kidney disease through Mendelian randomization analysis of druggable genes",Animal_Models_and_Physiology
+PMC3002170,"Nutritional supplements, COX-2 and IGF-1 expression in men on active surveillance for prostate cancer",Animal_Models_and_Physiology
+PMC8364238,"Spatial and temporal localization of SPIRRIG and WAVE/SCAR reveal roles for these proteins in actin-mediated root hair development",Plant_Biology_and_Agriculture
+PMC11353732,"Simulated Microgravity Alters Gene Regulation Linked to Immunity and Cardiovascular Disease",Cellular_and_Molecular_Biology
+PMC6057834,"NemaFlex: A microfluidics-based technology for standardized measurement of muscular strength of C. elegans",Technology_and_Methods
+PMC6386654,"Symbiotic organs shaped by distinct modes of genome evolution in cephalopods",Animal_Models_and_Physiology
+PMC11673879,"Thermal Plasticity and Evolutionary Constraints in Bacillus: Implications for Climate Change Adaptation",Microbiology_and_Infection
+PMC11492218,"The Effect of Different Concentrations of Epinephrine in Otoendoscopic Surgery on Surgical Field Clarity: A Double-Blind, Randomized Study",Animal_Models_and_Physiology
+PMC6371294,"FAIRness and Usability for Open-access Omics Data Systems",Technology_and_Methods
+PMC11127935,"Tardigrade secretory proteins protect biological structures from desiccation",Animal_Models_and_Physiology
+PMC10889206,"Bone Marrow Adipose Tissue Is Not Required for Reconstitution of the Immune System following Irradiation in Male Mice",Immune_System_and_Hematology
+PMC9116463,"Proteomic characterization of Aspergillus fumigatus isolated from air and surfaces of the International Space Station",Microbiology_and_Infection
+PMC9743659,"Multidrug-resistant Acinetobacter pittii is adapting to and exhibiting potential succession aboard the International Space Station",Microbiology_and_Infection
+PMC9293686,"Differential Single Cell Responses of Embryonic Stem Cells Versus Embryoid Bodies to Gravity Mechanostimulation",Cellular_and_Molecular_Biology
+PMC5771473,"Effects of hypothalamic leptin gene therapy on osteopetrosis in leptin-deficient mice",Musculoskeletal_System
+PMC9111996,"Asparagine biosynthesis as a mechanism of increased host lethality induced by Serratia marcescens in simulated microgravity environments",Microbiology_and_Infection
+PMC11166967,"Transcriptomics analysis reveals molecular alterations underpinning spaceflight dermatology",Animal_Models_and_Physiology
+PMC6746706,"Spaceflight influences gene expression, photoreceptor integrity, and oxidative stress-related damage in the murine retina",Nervous_System
+PMC6337482,"Proteomic Analysis of Mouse Brain Subjected to Spaceflight",Nervous_System
+PMC9108708,"A comprehensive SARS-CoV-2 and COVID-19 review, Part 1: Intracellular overdrive for SARS-CoV-2 infection",Microbiology_and_Infection
+PMC3502426,"Aging and Estrogen Status: A Possible Endothelium-Dependent Vascular Coupling Mechanism in Bone Remodeling",Musculoskeletal_System
+PMC3289768,"Three Routes to Modulate the Pore Size of the MscL Channel/Nanovalve",Cellular_and_Molecular_Biology
+PMC10764921,"Effects of altered gravity on growth and morphology in Wolffia globosa implications for bioregenerative life support systems and space-based agriculture",Plant_Biology_and_Agriculture
+PMC9502502,"Simulated Micro-, Lunar, and Martian Gravities on Earth—Effects on Escherichia coli Growth, Phenotype, and Sensitivity to Antibiotics",Microbiology_and_Infection
+PMC10607959,"Correction: Tran et al. Delayed Maturation of Oligodendrocyte Progenitors by Microgravity: Implications for Multiple Sclerosis and Space Flight. Life 2022, 12, 797",Nervous_System
+PMC10712242,"Integrative transcriptomics and proteomics profiling of Arabidopsis thaliana elucidates novel mechanisms underlying spaceflight adaptation",Plant_Biology_and_Agriculture
+PMC7516158,"Draft Genome Sequences of Lactobacillales Isolated from the International Space Station",Microbiology_and_Infection
+PMC5391430,"Draft Genome Sequences of Several Fungal Strains Selected for Exposure to Microgravity at the International Space Station",Microbiology_and_Infection
+PMC3012082,"Analysis of Interactions of Salmonella Type Three Secretion Mutants with 3-D Intestinal Epithelial Cells",Microbiology_and_Infection
+PMC8875396,"Genomic Characterization of the Titan-like Cell Producing Naganishia tulchinskyi, the First Novel Eukaryote Isolated from the International Space Station",Microbiology_and_Infection
+PMC3659353,"Spaceflight-induced alterations in cerebral artery vasoconstrictor, mechanical, and structural properties: implications for elevated cerebral perfusion and intracranial pressure",Cardiovascular_System
+PMC7235020,"Dose-dependent skeletal deficits due to varied reductions in mechanical loading in rats",Musculoskeletal_System
+PMC5181587,"Wortmannin-induced vacuole fusion enhances amyloplast dynamics in Arabidopsis zigzag1 hypocotyls",Plant_Biology_and_Agriculture
+PMC9287483,"Recent transcriptomic studies to elucidate the plant adaptive response to spaceflight and to simulated space environments",Plant_Biology_and_Agriculture
+PMC11166655,"Influence of the spaceflight environment on macrophage lineages",Immune_System_and_Hematology
+PMC11096397,"Microbial adaptation to spaceflight is correlated with bacteriophage-encoded functions",Microbiology_and_Infection
+PMC10410709,"Mitochondrial sulfide promotes life span and health span through distinct mechanisms in developing versus adult treated Caenorhabditis elegans",Animal_Models_and_Physiology
+PMC3901686,"Toll Mediated Infection Response Is Altered by Gravity and Spaceflight in Drosophila",Immune_System_and_Hematology
+PMC10432549,"Biofilm formation of Pseudomonas aeruginosa in spaceflight is minimized on lubricant impregnated surfaces",Microbiology_and_Infection
+PMC6529585,"Proteomic and Metabolomic Characteristics of Extremophilic Fungi Under Simulated Mars Conditions",Microbiology_and_Infection
+PMC5288125,"Leptin Stimulates Bone Formation in ob/ob Mice at Doses Having Minimal Impact on Energy Metabolism",Musculoskeletal_System
+PMC8024390,"ARG1 Functions in the Physiological Adaptation of Undifferentiated Plant Cells to Spaceflight",Plant_Biology_and_Agriculture
+PMC6289879,"NADPH Oxidase activity is required for ER stress survival in plants",Plant_Biology_and_Agriculture
+PMC11892206,"Immunization induces inflammation in the mouse heart during spaceflight",Immune_System_and_Hematology
+PMC7484075,"Draft Genome Sequences of Enterobacteriales Strains Isolated from the International Space Station",Microbiology_and_Infection
+PMC4507784,"Brassinazole resistant 1 (BZR1)-dependent brassinosteroid signalling pathway leads to ectopic activation of quiescent cell division and suppresses columella stem cell differentiation",Plant_Biology_and_Agriculture
+PMC5504618,"Human presence impacts fungal diversity of inflated lunar/Mars analog habitat",Microbiology_and_Infection
+PMC5018776,"Correction for Boothby et al., Evidence for extensive horizontal gene transfer from the draft genome of a tardigrade",Animal_Models_and_Physiology
+PMC6130020,"ANN1 and ANN2 Function in Post-Phloem Sugar Transport in Root Tips to Affect Primary Root Growth",Plant_Biology_and_Agriculture
+PMC4103452,"A method for preparing spaceflight RNA later-fixed Arabidopsis thaliana (Brassicaceae) tissue for scanning electron microscopy",Plant_Biology_and_Agriculture
+PMC5666834,"Redox Signaling and Its Impact on Skeletal and Vascular Responses to Spaceflight",Musculoskeletal_System
+PMC9953055,"Oligodendrocyte Progenitors Display Enhanced Proliferation and Autophagy after Space Flight",Nervous_System
+PMC10774393,"Altered quorum sensing and physiology of Staphylococcus aureus during spaceflight detected by multi-omics data analysis",Microbiology_and_Infection
+PMC3890248,"Understanding macrophage differentiation during space flight: The importance of ground-based experiments before space flight",Immune_System_and_Hematology
+PMC3774184,"Partial weight suspension: a novel murine model for investigating adaptation to reduced musculoskeletal loading",Technology_and_Methods
+PMC11222149,"Longitudinal multi-omics analysis of host microbiome architecture and immune responses during short-term spaceflight",Immune_System_and_Hematology
+PMC5826609,"Effects of spaceflight on the immunoglobulin repertoire of unimmunized C57BL/6 mice",Immune_System_and_Hematology
+PMC4453782,"Vesicles versus Tubes: Is Endoplasmic Reticulum-Golgi Transport in Plants Fundamentally Different from Other Eukaryotes?",Plant_Biology_and_Agriculture
+PMC6952069,"MetaMiner: A Scalable Peptidogenomics Approach for Discovery of Ribosomal Peptide Natural Products with Blind Modifications from Microbial Communities",Technology_and_Methods
+PMC8191917,"A parasitoid wasp of Drosophila employs preemptive and reactive strategies to deplete its host's blood cells",Animal_Models_and_Physiology
+PMC4462657,"MnSOD Overexpression Reduces Fibrosis and Pro-Apoptotic Signaling in the Aging Mouse Heart",Cardiovascular_System
+PMC10793275,"Draft genome sequence of Sphingomonas paucimobilis strain Sph5, isolated from tap water filtration membrane",Microbiology_and_Infection
+PMC7940393,"Modeled microgravity alters lipopolysaccharide and outer membrane vesicle production of the beneficial symbiont Vibrio fischeri",Microbiology_and_Infection
+PMC3422896,"14-3-3 phosphoprotein interaction networks – does isoform diversity present functional interaction specification?",Cellular_and_Molecular_Biology
+PMC8904044,"Environmental Dependence of Competitive Fitness in Rifampin-Resistant rpoB Mutants of Bacillus subtilis",Microbiology_and_Infection
+PMC6560652,"Physical Forces Modulate Oxidative Status and Stress Defense Meditated Metabolic Adaptation of Yeast Colonies: Spaceflight and Microgravity Simulations",Microbiology_and_Infection
+PMC5552977,"Draft Genome Sequences from a Novel Clade of Bacillus cereus Sensu Lato Strains, Isolated from the International Space Station",Microbiology_and_Infection
+PMC8104057,"Draft Genome Sequences of Aspergillus and Penicillium Species Isolated from the International Space Station and Crew Resupply Vehicle Capsule",Microbiology_and_Infection
+PMC3242767,"Evaluation of Microorganisms Cultured from Injured and Repressed Tissue Regeneration Sites in Endangered Giant Aquatic Ozark Hellbender Salamanders",Animal_Models_and_Physiology
+PMC11166943,"Astronaut omics and the impact of space on the human body at scale",Mission_Planning_and_Policy
+PMC10470837,"Reviewing the state of biosensors and lab-on-a-chip technologies: opportunities for extreme environments and space exploration",Technology_and_Methods
+PMC3856860,"Chronic Skeletal Unloading of the Rat Femur: Mechanisms and Functional Consequences of Vascular Remodeling",Cardiovascular_System
+PMC8234954,"Detection of Genes in Arabidopsis thaliana L. Responding to DNA Damage from Radiation and Other Stressors in Spaceflight",Plant_Biology_and_Agriculture
+PMC11888247,"Candida albicans Colonization Modulates Murine Ethanol Consumption and Behavioral Responses Through Elevation of Serum Prostaglandin E2 and Impact on the Striatal Dopamine System",Microbiology_and_Infection
+PMC7467030,"Hypotheses about sub-optimal hydration in the weeks before coronavirus disease (COVID-19) as a risk factor for dying from COVID-19",Animal_Models_and_Physiology
+PMC7415877,"Molecular Muscle Experiment: Hardware and Operational Lessons for Future Astrobiology Space Experiments",Technology_and_Methods
+PMC10058394,"Brachypodium distachyon Seedlings Display Accession-Specific Morphological and Transcriptomic Responses to the Microgravity Environment of the International Space Station",Plant_Biology_and_Agriculture
+PMC5498037,"Effects of low-dose rate γ-irradiation combined with simulated microgravity on markers of oxidative stress, DNA methylation potential, and remodeling in the mouse heart",Radiation_Biology
+PMC10261121,"Future space experiment platforms for astrobiology and astrochemistry research",Mission_Planning_and_Policy
+PMC11166948,"Spatiotemporal expression and control of haemoglobin in space",Animal_Models_and_Physiology
+PMC9258157,"Metabolic modeling of the International Space Station microbiome reveals key microbial interactions",Microbiology_and_Infection
+PMC2913424,"From Cellular Mechanotransduction to Biologically Inspired Engineering",Technology_and_Methods
+PMC6452512,"Characterization of the total and viable bacterial and fungal communities associated with the International Space Station surfaces",Microbiology_and_Infection
+PMC4411111,"REGULATOR OF BULB BIOGENESIS1 (RBB1) Is Involved in Vacuole Bulb Formation in Arabidopsis",Plant_Biology_and_Agriculture
+PMC4052902,"Phosphoinositide-signaling is one component of a robust plant defense response",Plant_Biology_and_Agriculture
+PMC11166911,"Spatially resolved multiomics on the neuronal effects induced by spaceflight in mice",Nervous_System
+PMC7870178,"Comprehensive Multi-Omics Analysis Reveals Mitochondrial Stress as a Central Biological Hub for Spaceflight Impact",Cellular_and_Molecular_Biology
+PMC4624184,"Microbiomes of the dust particles collected from the International Space Station and Spacecraft Assembly Facilities",Microbiology_and_Infection
+PMC10142442,"Inhibition of Cytomegalovirus by Pentacta pygmaea Fucosylated Chondroitin Sulfate Depends on Its Molecular Weight",Microbiology_and_Infection
+PMC6915713,"Multi-omics analysis of multiple missions to space reveal a theme of lipid dysregulation in mouse liver",Animal_Models_and_Physiology
+PMC8896891,"The interaction of vortical flows with red cells in venous valve mimics",Cardiovascular_System
+PMC10025027,"Amelioration of the physio-biochemical responses to salinity stress and computing the primary germination index components in cauliflower on seed priming",Plant_Biology_and_Agriculture
+PMC5515514,"Spaceflight-induced vertebral bone loss in ovariectomized rats is associated with increased bone marrow adiposity and no change in bone formation",Musculoskeletal_System
+PMC10780891,"Bread Wheat in Space Flight: Is There a Difference in Kernel Quality?",Plant_Biology_and_Agriculture
+PMC3593973,"Chimeras reveal a single lipid-interface residue that controls MscL channel kinetics as well as mechanosensitivity",Cellular_and_Molecular_Biology
+PMC3430326,"The MscS and MscL Families of Mechanosensitive Channels Act as Microbial Emergency Release Valves",Cellular_and_Molecular_Biology
+PMC11233762,"Upregulation of Amy1 in the salivary glands of mice exposed to a lunar gravity environment using the multiple artificial gravity research system",Animal_Models_and_Physiology
+PMC9400218,"Machine learning algorithm to characterize antimicrobial resistance associated with the International Space Station surface microbiome",Technology_and_Methods
+PMC11126634,"Fungal diversity differences in the indoor dust microbiome from built environments on earth and in space",Microbiology_and_Infection
+PMC7138367,"Multiscale effects of spaceflight on murine tendon and bone",Musculoskeletal_System
+PMC12034070,"Blood Flow Restriction Training: A Tool to Enhance Rehabilitation and Build Athlete Resiliency",Animal_Models_and_Physiology
+PMC4653058,"Spaceflight alters expression of microRNA during T-cell activation",Immune_System_and_Hematology
+PMC6339989,"From the international space station to the clinic: how prolonged unloading may disrupt lumbar spine stability",Musculoskeletal_System
+PMC3044105,"The role of FGF-2 and BMP-2 in regulation of gene induction, cell proliferation and mineralization",Cellular_and_Molecular_Biology
+PMC8518694,"Cadaverine regulates biotin synthesis to modulate primary root growth in Arabidopsis",Plant_Biology_and_Agriculture
+PMC8932657,"Piezo1 regulates the regenerative capacity of skeletal muscles via orchestration of stem cell morphological states",Musculoskeletal_System
+PMC2897429,"New Device for High-Throughput Viability Screening of Flow Biofilms",Technology_and_Methods
+PMC5460263,"Three-dimensional organotypic co-culture model of intestinal epithelial cells and macrophages to study Salmonella enterica colonization patterns",Technology_and_Methods
+PMC7787258,"Prolonged Exposure to Microgravity Reduces Cardiac Contractility and Initiates Remodeling in Drosophila",Cardiovascular_System
+PMC3508904,"The dynamics of protein-protein interactions between domains of MscL at the cytoplasmic-lipid interface",Cellular_and_Molecular_Biology
+PMC11166969,"Secretome profiling reveals acute changes in oxidative stress, brain homeostasis, and coagulation following short-duration spaceflight",Nervous_System
+PMC3748764,"Multiparameter Behavioral Analyses Provide Insights to Mechanisms of Cyanide Resistance in Caenorhabditis elegans",Animal_Models_and_Physiology
+PMC10960378,"Genomic, functional, and metabolic enhancements in multidrug-resistant Enterobacter bugandensis facilitating its persistence and succession in the International Space Station",Microbiology_and_Infection
+PMC6048781,"ERULUS Is a Plasma Membrane-Localized Receptor-Like Kinase That Specifies Root Hair Growth by Maintaining Tip-Focused Cytoplasmic Calcium Oscillations",Plant_Biology_and_Agriculture
+PMC6141014,"Structural and functional properties of bone are compromised in amyotrophic lateral sclerosis mice",Musculoskeletal_System
+PMC8468678,"Simulated Microgravity Promotes Horizontal Gene Transfer of Antimicrobial Resistance Genes between Bacterial Genera in the Absence of Antibiotic Selective Pressure",Microbiology_and_Infection
+PMC11046949,"Antiviral screening of natural, anti-inflammatory compound library against African swine fever virus",Microbiology_and_Infection
+PMC6280456,"Correction to: Succession and persistence of microbial communities and antimicrobial resistance genes associated with International Space Station environmental surfaces",Microbiology_and_Infection
+PMC11302229,"Identification and characterization of a skin microbiome on Caenorhabditis elegans suggests environmental microbes confer cuticle protection",Animal_Models_and_Physiology
+PMC8430797,"Mammalian and Invertebrate Models as Complementary Tools for Gaining Mechanistic Insight on Muscle Responses to Spaceflight",Musculoskeletal_System
+PMC11167060,"Cosmic kidney disease: an integrated pan-omic, physiological and morphological study into spaceflight-induced renal dysfunction",Animal_Models_and_Physiology
+PMC4340379,"Trimeric Structure of (+)-Pinoresinol-forming Dirigent Protein at 1.95 Å Resolution with Three Isolated Active Sites",Cellular_and_Molecular_Biology
+PMC2991213,"Chondrogenesis and Mineralization During In Vitro Culture of Human Mesenchymal Stem Cells on Three-Dimensional Woven Scaffolds",Technology_and_Methods
+PMC5047659,"Plastid osmotic stress influences cell differentiation at the plant shoot apex",Plant_Biology_and_Agriculture
+PMC11088941,"3D Oral and Cervical Tissue Models to Study Papillomavirus Host-Pathogen Interactions",Technology_and_Methods
+PMC9583032,"Routine omics collection is a golden opportunity for European human research in space and analog environments",Mission_Planning_and_Policy
+PMC7264257,"Biomass Production of the EDEN ISS Space Greenhouse in Antarctica During the 2018 Experiment Phase",Plant_Biology_and_Agriculture
+PMC5910807,"Roll maneuvers are essential for active reorientation of Caenorhabditis elegans in 3D media",Animal_Models_and_Physiology
+PMC4211383,"Light and gravity signals synergize in modulating plant development",Plant_Biology_and_Agriculture
+PMC5666744,"Spaceflight Activates Autophagy Programs and the Proteasome in Mouse Liver",Animal_Models_and_Physiology
+PMC11869762,"Ginsenoside Reshapes Intestinal Microecology to Alleviate Microgravity Stress",Microbiology_and_Infection
+PMC4917201,"Hypothalamic Leptin Gene Therapy Reduces Body Weight without Accelerating Age-Related Bone Loss",Musculoskeletal_System
+PMC5219934,"Environmental cues and symbiont microbe-associated molecular patterns function in concert to drive the daily remodelling of the crypt-cell brush border of the Euprymna scolopes light organ",Animal_Models_and_Physiology
+PMC3503204,"MscS-Like10 is a stretch-activated ion channel from Arabidopsis thaliana with a preference for anions",Plant_Biology_and_Agriculture
+PMC4385880,"Spaceflight on the Bion-M1 biosatellite alters cerebral artery vasomotor and mechanical properties in mice",Cardiovascular_System
+PMC3187170,"Induction of Attachment-Independent Biofilm Formation and Repression of hfq Expression by Low-Fluid-Shear Culture of Staphylococcus aureus",Microbiology_and_Infection
+PMC5600826,"Intrauterine exposure to maternal stress alters Bdnf IV DNA methylation and telomere length in the brain of adult rat offspring",Animal_Models_and_Physiology
+PMC11451251,"Adaptation to space conditions of novel bacterial species isolated from the International Space Station revealed by functional gene annotations and comparative genome analysis",Microbiology_and_Infection
+PMC5114340,"Genetic and tissue level muscle-bone interactions during unloading and reambulation",Musculoskeletal_System
+PMC5736159,"Validation of Methods to Assess the Immunoglobulin Gene Repertoire in Tissues Obtained from Mice on the International Space Station",Technology_and_Methods
+PMC6081456,"Acceleration profiles and processing methods for parabolic flight",Technology_and_Methods
+PMC9547011,"A multi-omics longitudinal study of the murine retinal response to chronic low-dose irradiation and simulated microgravity",Radiation_Biology
+PMC5415411,"Maintaining the Factory: The Roles of the Unfolded Protein Response in Cellular Homeostasis in Plants",Plant_Biology_and_Agriculture
+PMC10390562,"Paving the way to better understand the effects of prolonged spaceflight on operational performance and its neural bases",Nervous_System
+PMC3558598,"Ehrlichia chaffeensis replication sites in adult Drosophila melanogaster",Microbiology_and_Infection
+PMC9241228,"Microbial Tracking-2, a metagenomics analysis of bacteria and fungi onboard the International Space Station",Microbiology_and_Infection
+PMC4750446,"Dried plum diet protects from bone loss caused by ionizing radiation",Radiation_Biology
+PMC6689164,"Reproducible changes in the gut microbiome suggest a shift in microbial and host metabolism during spaceflight",Microbiology_and_Infection
+PMC6547757,"Characterization of mouse ocular response to a 35-day spaceflight mission: Evidence of blood-retinal barrier disruption and ocular adaptations",Nervous_System
+PMC10751425,"Bisphosphonates attenuate age‐related muscle decline in Caenorhabditis elegans",Animal_Models_and_Physiology
+PMC11324864,"Simulated microgravity impairs human NK cell cytotoxic activity against space radiation-relevant leukemic cells",Immune_System_and_Hematology
+PMC9031868,"Understanding the Complexities and Changes of the Astronaut Microbiome for Successful Long-Duration Space Missions",Microbiology_and_Infection
+PMC3350920,"The 14-3-3 proteins of Arabidopsis regulate root growth and chloroplast development as components of the photosensory system",Plant_Biology_and_Agriculture
+PMC5817088,"Alterations in the Spectrum of Spontaneous Rifampicin-Resistance Mutations in the Bacillus subtilis rpoB Gene after Cultivation in the Human Spaceflight Environment",Microbiology_and_Infection
+PMC3570223,"Evaluation of in vitro macrophage differentiation during space flight",Immune_System_and_Hematology
+PMC7599661,"Approaching Gravity as a Continuum Using the Rat Partial Weight-Bearing Model",Technology_and_Methods
+PMC6387434,"GeneLab Database Analyses Suggest Long-Term Impact of Space Radiation on the Cardiovascular System by the Activation of FYN Through Reactive Oxygen Species",Radiation_Biology
+PMC5201052,"Draft Genome Sequences of Biosafety Level 2 Opportunistic Pathogens Isolated from the Environmental Surfaces of the International Space Station",Microbiology_and_Infection
+PMC7076552,"Test of Arabidopsis Space Transcriptome: A Discovery Environment to Explore Multiple Plant Biology Spaceflight Experiments",Plant_Biology_and_Agriculture
+PMC4964660,"Apollo Lunar Astronauts Show Higher Cardiovascular Disease Mortality: Possible Deep Space Radiation Effects on the Vascular Endothelium",Radiation_Biology
+PMC4826010,"HLB1 Is a Tetratricopeptide Repeat Domain-Containing Protein That Operates at the Intersection of the Exocytic and Endocytic Pathways at the TGN/EE in Arabidopsis",Plant_Biology_and_Agriculture
+PMC10264680,"The EXO70 inhibitor Endosidin2 alters plasma membrane protein composition in Arabidopsis roots",Plant_Biology_and_Agriculture
+PMC3190158,"The oligomeric state of the truncated mechanosensitive channel of large conductance shows no variance in vivo",Cellular_and_Molecular_Biology
+PMC5477841,"Spaceflight-Induced Bone Loss Alters Failure Mode and Reduces Bending Strength in Murine Spinal Segments",Musculoskeletal_System
+PMC9701605,"Challenges and considerations for single-cell and spatially resolved transcriptomics sample collection during spaceflight",Technology_and_Methods
+PMC6240453,"Comparing RNA‐Seq and microarray gene expression data in two zones of the Arabidopsis root apex relevant to spaceflight",Plant_Biology_and_Agriculture
+PMC10027818,"Meta-analysis of the space flight and microgravity response of the Arabidopsis plant transcriptome",Plant_Biology_and_Agriculture
+PMC5286820,"Skewing in Arabidopsis roots involves disparate environmental signaling pathways",Plant_Biology_and_Agriculture
+PMC9693084,"Utilizing the KSC Fixation Tube to Conduct Human-Tended Plant Biology Experiments on a Suborbital Spaceflight",Plant_Biology_and_Agriculture
+PMC11339457,"Discoveries from human stem cell research in space that are relevant to advancing cellular therapies on Earth",Cellular_and_Molecular_Biology
+PMC8953707,"Detection of Target Genes for Drug Repurposing to Treat Skeletal Muscle Atrophy in Mice Flown in Spaceflight",Musculoskeletal_System
+PMC9098553,"Plants grown in Apollo lunar regolith present stress-associated transcriptomes that inform prospects for lunar exploration",Plant_Biology_and_Agriculture
+PMC6447593,"Spaceflight-induced alternative splicing during seedling development in Arabidopsis thaliana",Plant_Biology_and_Agriculture
+PMC11701653,"NASA open science data repository: open science for life in space",Mission_Planning_and_Policy
+PMC5454470,"Spaceflight-induced synaptic modifications within hair cells of the mammalian utricle",Nervous_System
+PMC7503278,"Cell Type-Specific Imaging of Calcium Signaling in Arabidopsis thaliana Seedling Roots Using GCaMP3",Plant_Biology_and_Agriculture
+PMC4430214,"Post-Spaceflight (STS-135) Mouse Splenocytes Demonstrate Altered Activation Properties and Surface Molecule Expression",Immune_System_and_Hematology
+PMC9865768,"In Silico Analysis of a Drosophila Parasitoid Venom Peptide Reveals Prevalence of the Cation–Polar–Cation Clip Motif in Knottin Proteins",Animal_Models_and_Physiology
+PMC7890410,"Spaceflight affects neuronal morphology and alters transcellular degradation of neuronal debris in adult Caenorhabditis elegans",Nervous_System
+PMC6366624,"A comparison of unamplified and massively multiplexed PCR amplification for murine antibody repertoire sequencing",Technology_and_Methods
+PMC9706465,"The vacuolar H+/Ca transporter CAX1 participates in submergence and anoxia stress responses",Plant_Biology_and_Agriculture
+PMC10414970,"The AUX1-AFB1-CNGC14 module establishes a longitudinal root surface pH profile",Plant_Biology_and_Agriculture
+PMC4050424,"Effects of spaceflight and ground recovery on mesenteric artery and vein constrictor properties in mice",Cardiovascular_System
+PMC11166646,"Release of CD36-associated cell-free mitochondrial DNA and RNA as a hallmark of space environment response",Cellular_and_Molecular_Biology
+PMC2915878,"The Drosophila SUN protein Spag4 cooperates with the coiled-coil protein Yuri Gagarin to maintain association of the basal body and spermatid nucleus",Animal_Models_and_Physiology
+PMC5387210,"TNO1, a TGN-localized SNARE-interacting protein, modulates root skewing in Arabidopsis thaliana",Plant_Biology_and_Agriculture
+PMC6590338,"Recent advances in the genome mining of Aspergillus secondary metabolites (covering 2012–2018)",Microbiology_and_Infection
+PMC6945029,"Immune Suppressive Extracellular Vesicle Proteins of Leptopilina heterotoma Are Encoded in the Wasp Genome",Animal_Models_and_Physiology
+PMC11357997,"Molecular and physiological changes in the SpaceX Inspiration4 civilian crew",Mission_Planning_and_Policy
+PMC8716943,"Bundling up the Role of the Actin Cytoskeleton in Primary Root Growth",Plant_Biology_and_Agriculture
+PMC9695374,"Mitochondria-Targeted Human Catalase in the Mouse Longevity MCAT Model Mitigates Head-Tilt Bedrest-Induced Neuro-Inflammation in the Hippocampus",Nervous_System
+PMC11263583,"Protective alleles and precision healthcare in crewed spaceflight",Mission_Planning_and_Policy
+PMC10797188,"Drosophila parasitoids go to space: Unexpected effects of spaceflight on hosts and their parasitoids",Animal_Models_and_Physiology
+PMC5515519,"Evaluation of rodent spaceflight in the NASA animal enclosure module for an extended operational period (up to 35 days)",Technology_and_Methods
+PMC6597714,"Effect of Leptin Deficiency on the Skeletal Response to Hindlimb Unloading in Adult Male Mice",Musculoskeletal_System
+PMC11167097,"Biological horizons: pioneering open science in the cosmos",Mission_Planning_and_Policy
+PMC9576569,"Muscle atrophy phenotype gene expression during spaceflight is linked to a metabolic crosstalk in both the liver and the muscle in mice",Musculoskeletal_System
+PMC7733933,"Desiccation Mitigates Heat Stress in the Resurrection Fern, Pleopeltis polypodioides",Plant_Biology_and_Agriculture
+PMC4379453,"Type 2 diabetes alters bone and marrow blood flow and vascular control mechanisms in the ZDF rat",Cardiovascular_System
+PMC9699585,"Space Microgravity Alters Neural Stem Cell Division: Implications for Brain Cancer Research on Earth and in Space",Nervous_System
+PMC4042434,"Acute Exposure to High Dose γ-Radiation Results in Transient Activation of Bone Lining Cells",Radiation_Biology
+PMC8890767,"Safety and Pharmacokinetics of Intranasally Administered Heparin",Animal_Models_and_Physiology
+PMC4118556,"Partial Reductions in Mechanical Loading Yield Proportional Changes in Bone Density, Bone Architecture, and Muscle Mass",Musculoskeletal_System
+PMC3838407,"Microfluidics-enabled method to identify modes of Caenorhabditis elegans paralysis in four anthelmintics",Technology_and_Methods
+PMC6615562,"The CaV1.2 L-type calcium channel regulates bone homeostasis in the middle and inner ear",Animal_Models_an
